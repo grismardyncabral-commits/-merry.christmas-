@@ -1519,8 +1519,7 @@
   <script>
     (function () {
       "use strict";
-
-      const UNLOCK_DATE = new Date(2026, 11, 1, 0, 0, 0);
+const UNLOCK_DATE = new Date(2026, 11, 25, 0, 0, 0);
       const STORAGE_PREFIX = "chimenea_app_v2_";
       const ACTIVE_ID_KEY = STORAGE_PREFIX + "active_fireplace_id";
 
