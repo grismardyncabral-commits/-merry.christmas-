@@ -1,4 +1,3 @@
-
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
@@ -6,11 +5,11 @@
   <meta property="og:title" content="Chimenea — Deja que tus amigos llenen tu chimenea" />
   <meta property="og:description" content="Cuelga una bota con un mensaje, consejo o recomendación. Se abren el 25 de diciembre." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://grismardyncabral-commits.github.io/-merry.christmas-/og-chimenea.png" />
+  <meta property="og:image" content="https://grismardyncabral-commits.github.io/-merry.christmas-/chimenea_1_cabana_oscura_mensaje.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://grismardyncabral-commits.github.io/-merry.christmas-/og-chimenea.png" />
+  <meta name="twitter:image" content="https://grismardyncabral-commits.github.io/-merry.christmas-/chimenea_1_cabana_oscura_mensaje.png" />
   <title>Chimenea — Deja que tus amigos llenen tu chimenea</title>
   <meta name="claude:search" content="Chimenea es una chimenea navideña animada donde los amigos cuelgan botas con un mensaje, consejo o recomendación que se abren el 25 de diciembre. Se puede crear la propia chimenea, elegir paleta de colores, compartir el enlace y guardar un código de acceso. Estilo editorial sereno, con nieve y fuego animados." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -871,7 +870,7 @@
 
       <div class="share-story-box">
         <div class="share-story-preview-row">
-          <img id="share-story-thumb" class="share-story-thumb" src="./share-warm.png" alt="Vista previa de tarjeta para estado o historia" />
+          <img id="share-story-thumb" class="share-story-thumb" src="./chimenea_1_cabana_oscura_mensaje.png" alt="Vista previa de tarjeta para estado o historia" />
           <div>
             <h3 class="share-story-title">Para tu estado o historia</h3>
             <p class="share-story-copy">Se envía el estilo elegido de tu chimenea. En WhatsApp también va el enlace debajo de la foto.</p>
@@ -937,11 +936,11 @@
       const ACTIVE_ID_KEY = STORAGE_PREFIX + "active_fireplace_id";
 
       const SHARE_PRESET_IMAGES = {
-        "warm-editorial": "./share-warm.png",
-        "nordic-sage": "./share-sage.png",
-        "petrol-cream": "./share-sage.png",
-        "burgundy-sand": "./share-burgundy.png",
-        "midnight-gold": "./share-midnight.png"
+        "warm-editorial": "./chimenea_1_cabana_oscura_mensaje.png",
+        "nordic-sage": "./chimenea_2_estilo_claro_mensaje.png",
+        "petrol-cream": "./chimenea_2_estilo_claro_mensaje.png",
+        "burgundy-sand": "./chimenea_4_acuarela_mensaje.png",
+        "midnight-gold": "./chimenea_3_negro_dorado_mensaje.png"
       };
 
       const STORY_PALETTES = {
