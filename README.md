@@ -1,4 +1,4 @@
-
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
@@ -871,7 +871,7 @@
 
       <div class="share-story-box">
         <div class="share-story-preview-row">
-          <img id="share-story-thumb" class="share-story-thumb" src="./assets/share-warm.png" alt="Vista previa de tarjeta para estado o historia" />
+          <img id="share-story-thumb" class="share-story-thumb" src="./share-warm.png" alt="Vista previa de tarjeta para estado o historia" />
           <div>
             <h3 class="share-story-title">Para tu estado o historia</h3>
             <p class="share-story-copy">Se envía el estilo elegido de tu chimenea. En WhatsApp también va el enlace debajo de la foto.</p>
@@ -937,11 +937,11 @@
       const ACTIVE_ID_KEY = STORAGE_PREFIX + "active_fireplace_id";
 
       const SHARE_PRESET_IMAGES = {
-        "warm-editorial": "./assets/share-warm.png",
-        "nordic-sage": "./assets/share-sage.png",
-        "petrol-cream": "./assets/share-sage.png",
-        "burgundy-sand": "./assets/share-burgundy.png",
-        "midnight-gold": "./assets/share-midnight.png"
+        "warm-editorial": "./share-warm.png",
+        "nordic-sage": "./share-sage.png",
+        "petrol-cream": "./share-sage.png",
+        "burgundy-sand": "./share-burgundy.png",
+        "midnight-gold": "./share-midnight.png"
       };
 
       const STORY_PALETTES = {
