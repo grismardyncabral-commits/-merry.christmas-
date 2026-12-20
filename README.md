@@ -186,13 +186,7 @@
       100% { transform: translate3d(-8px, 105vh, 0); }
     }
 
-    .top-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 4px 2px 14px;
-    }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 4px 2px 14px; }
 
     .brand-logo {
       background: transparent;
@@ -222,11 +216,7 @@
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
-      transition: transform 0.15s ease, background-color 0.2s ease, opacity 0.2s ease;
     }
-
-    .icon-btn:hover { background-color: var(--bg-surface-soft); }
-    .icon-btn:active { transform: scale(0.95); }
 
     .lang-btn {
       height: 34px;
@@ -524,7 +514,7 @@
 
     .share-story-box { margin-top: 16px; padding: 14px; border-radius: 18px; background-color: var(--bg-surface-soft); border: 1px solid var(--border-subtle); }
     .share-story-preview-row { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
-    .share-story-thumb { width: 68px; height: 112px; border-radius: 12px; object-fit: cover; border: 1px solid var(--border-subtle); background-color: var(--bg-page); flex: none; }
+    .share-story-thumb { width: 84px; height: 84px; border-radius: 12px; object-fit: cover; border: 1px solid var(--border-subtle); background-color: var(--bg-page); flex: none; }
     .share-story-title { margin: 0 0 4px; font-family: "Instrument Serif", Georgia, serif; font-size: 22px; font-weight: 400; line-height: 1.1; }
     .share-story-copy { margin: 0; font-size: 12px; line-height: 1.45; color: var(--text-muted); }
     .share-story-actions { display: flex; flex-direction: column; gap: 8px; }
@@ -881,10 +871,10 @@
 
       <div class="share-story-box">
         <div class="share-story-preview-row">
-          <img id="share-story-thumb" class="share-story-thumb" alt="Vista previa de tarjeta para estado o historia" />
+          <img id="share-story-thumb" class="share-story-thumb" src="./assets/share-warm.png" alt="Vista previa de tarjeta para estado o historia" />
           <div>
             <h3 class="share-story-title">Para tu estado o historia</h3>
-            <p class="share-story-copy">Tu link va escrito en la imagen con la chimenea y las botas colgadas. En WhatsApp también va debajo de la foto.</p>
+            <p class="share-story-copy">Se envía el estilo elegido de tu chimenea. En WhatsApp también va el enlace debajo de la foto.</p>
           </div>
         </div>
         <div class="share-story-actions">
@@ -946,12 +936,20 @@
       const STORAGE_PREFIX = "chimenea_app_v2_";
       const ACTIVE_ID_KEY = STORAGE_PREFIX + "active_fireplace_id";
 
+      const SHARE_PRESET_IMAGES = {
+        "warm-editorial": "./assets/share-warm.png",
+        "nordic-sage": "./assets/share-sage.png",
+        "petrol-cream": "./assets/share-sage.png",
+        "burgundy-sand": "./assets/share-burgundy.png",
+        "midnight-gold": "./assets/share-midnight.png"
+      };
+
       const STORY_PALETTES = {
-        "warm-editorial": { bg: "#f5f2eb", card: "#ffffff", soft: "#ede9df", text: "#18221e", muted: "#5d6862", mantel: "#d8cfc0", mantelDark: "#b9ae9c", hearth: "#25292e", inner: "#14171a", leaf: "#2e5947", flameOut: "#ea580c", flameMid: "#f59e0b", flameCore: "#fef08a" },
-        "nordic-sage": { bg: "#f2f4f0", card: "#ffffff", soft: "#e6eae2", text: "#1a2520", muted: "#55645c", mantel: "#cfc7b8", mantelDark: "#afa594", hearth: "#222927", inner: "#121615", leaf: "#3b6953", flameOut: "#e05a2b", flameMid: "#f2a93b", flameCore: "#fff3b0" },
-        "petrol-cream": { bg: "#f4f1ea", card: "#ffffff", soft: "#e8e3d8", text: "#15232b", muted: "#52636d", mantel: "#d5cbb9", mantelDark: "#b6aa96", hearth: "#1f2a33", inner: "#10171c", leaf: "#265c66", flameOut: "#ea6227", flameMid: "#f7b334", flameCore: "#fef6b3" },
-        "burgundy-sand": { bg: "#f6efe9", card: "#ffffff", soft: "#ece1d7", text: "#29181b", muted: "#6c5559", mantel: "#decab8", mantelDark: "#bfa691", hearth: "#291c20", inner: "#150e10", leaf: "#395c48", flameOut: "#e35325", flameMid: "#f5a623", flameCore: "#fff0ad" },
-        "midnight-gold": { bg: "#141716", card: "#1d2220", soft: "#262d2a", text: "#f3efe6", muted: "#a6afa9", mantel: "#3b3730", mantelDark: "#292621", hearth: "#111413", inner: "#080909", leaf: "#2f5c47", flameOut: "#f06522", flameMid: "#fbbf24", flameCore: "#fef9c3" }
+        "warm-editorial": { bg: "#f5f2eb", soft: "#ede9df", text: "#18221e", muted: "#5d6862" },
+        "nordic-sage": { bg: "#f2f4f0", soft: "#e6eae2", text: "#1a2520", muted: "#55645c" },
+        "petrol-cream": { bg: "#f4f1ea", soft: "#e8e3d8", text: "#15232b", muted: "#52636d" },
+        "burgundy-sand": { bg: "#f6efe9", soft: "#ece1d7", text: "#29181b", muted: "#6c5559" },
+        "midnight-gold": { bg: "#141716", soft: "#262d2a", text: "#f3efe6", muted: "#a6afa9" }
       };
 
       const CATEGORIES = {
@@ -964,11 +962,10 @@
         es: {
           brand: "Chimenea", colors: "Colores", fireplaceOf: (owner) => `La chimenea de ${owner}`, createdOn: (dateStr) => `Creada el ${dateStr}`,
           stockingsCount: (n) => n === 1 ? "1 bota colgada en la chimenea" : `${n} botas colgadas en la chimenea`,
-          unlockDateLabel: "Se abren el 25 de diciembre de 2026.",
           countdownPrefix: (d) => d <= 1 ? "Se abren mañana, el 25 de diciembre." : `Se abren en ${d} días, el 25 de diciembre.`,
           unlockedLabel: "¡Ya es 25 de diciembre de 2026! Las botas están listas para abrirse.",
           shareBtn: "Compartir mi chimenea", hangLink: "Dejar una bota", createLink: "Crea la tuya", accessCodeLink: "Mi código de acceso",
-          shelfHeading: "Botas colgadas", shelfPrivacy: "Nombres visibles solo para el propietario", hiddenSender: "Remitente privado",
+          shelfHeading: "Botas colgadas", shelfPrivacy: "Nombres visibles solo para el propietario",
           ownerBanner: (code) => `Propietario verificado · Código ${code}`, logoutBtn: "Salir",
           createHeroTitle: "Deja que tus amigos llenen tu chimenea.",
           createHeroSubtitle: "Te dejan botas con un mensaje, consejo o recomendación dentro. Las abres el 25 de diciembre.",
@@ -979,18 +976,17 @@
           contentLabel: (catName) => `Tu ${catName.toLowerCase()}`, submitHangBtn: "Colgar bota en la chimenea",
           lockedMessage: (dateStr) => `Esta bota está sellada hasta el ${dateStr} a las 00:00. Nadie puede leer su contenido antes de esa fecha.`,
           ownerOnlySenderNote: "Solo tú (como propietario autenticado) puedes ver el nombre de quien dejó esta bota.",
-          toastCreated: (code) => `Chimenea creada. Tu código único es ${code}`, toastHung: "Bota colgada en la chimenea.",
-          toastOwnerOk: "Código verificado. Ahora ves los nombres de los remitentes.", toastCodeErr: "El código no coincide con esta chimenea.",
-          toastCopied: "Link copiado al portapapeles.", toastStorySaved: "Tarjeta descargada. Súbela a tu estado o historia."
+          toastHung: "Bota colgada en la chimenea.", toastOwnerOk: "Código verificado. Ahora ves los nombres de los remitentes.",
+          toastCodeErr: "El código no coincide con esta chimenea.", toastCopied: "Link copiado al portapapeles.",
+          toastStorySaved: "Imagen descargada. Súbela a tu estado o historia."
         },
         en: {
           brand: "Chimenea", colors: "Colors", fireplaceOf: (owner) => `${owner}'s Fireplace`, createdOn: (dateStr) => `Created on ${dateStr}`,
           stockingsCount: (n) => n === 1 ? "1 stocking hung on the fireplace" : `${n} stockings hung on the fireplace`,
-          unlockDateLabel: "They open on December 25, 2026.",
           countdownPrefix: (d) => d <= 1 ? "They open tomorrow, on December 25." : `They open in ${d} days, on December 25.`,
           unlockedLabel: "It's December 25, 2026! Stockings are ready to open.",
           shareBtn: "Share my fireplace", hangLink: "Leave a stocking", createLink: "Create yours", accessCodeLink: "My access code",
-          shelfHeading: "Hung stockings", shelfPrivacy: "Sender names visible only to owner", hiddenSender: "Private sender",
+          shelfHeading: "Hung stockings", shelfPrivacy: "Sender names visible only to owner",
           ownerBanner: (code) => `Owner verified · Code ${code}`, logoutBtn: "Sign out",
           createHeroTitle: "Let your friends fill your fireplace.",
           createHeroSubtitle: "They leave stockings with a message, advice, or recommendation inside. You open them on December 25.",
@@ -1001,18 +997,17 @@
           contentLabel: (catName) => `Your ${catName.toLowerCase()}`, submitHangBtn: "Hang stocking on fireplace",
           lockedMessage: (dateStr) => `This stocking is sealed until ${dateStr} at 00:00. No one can read its content before then.`,
           ownerOnlySenderNote: "Only you (as the authenticated owner) can see who left this stocking.",
-          toastCreated: (code) => `Fireplace created. Your unique code is ${code}`, toastHung: "Stocking hung on the fireplace.",
-          toastOwnerOk: "Code verified. Sender names are now visible.", toastCodeErr: "Code does not match this fireplace.",
-          toastCopied: "Link copied to clipboard.", toastStorySaved: "Card downloaded. Upload it to your status or story."
+          toastHung: "Stocking hung on the fireplace.", toastOwnerOk: "Code verified. Sender names are now visible.",
+          toastCodeErr: "Code does not match this fireplace.", toastCopied: "Link copied to clipboard.",
+          toastStorySaved: "Image downloaded. Upload it to your status or story."
         },
         pt: {
           brand: "Chimenea", colors: "Cores", fireplaceOf: (owner) => `A lareira de ${owner}`, createdOn: (dateStr) => `Criada em ${dateStr}`,
           stockingsCount: (n) => n === 1 ? "1 meia pendurada na lareira" : `${n} meias penduradas na lareira`,
-          unlockDateLabel: "Abrem em 25 de dezembro de 2026.",
           countdownPrefix: (d) => d <= 1 ? "Abrem amanhã, em 25 de dezembro." : `Abrem em ${d} dias, em 25 de dezembro.`,
           unlockedLabel: "É 25 de dezembro de 2026! As meias podem ser abertas.",
           shareBtn: "Compartilhar minha lareira", hangLink: "Deixar uma meia", createLink: "Crie a sua", accessCodeLink: "Meu código de acesso",
-          shelfHeading: "Meias penduradas", shelfPrivacy: "Nomes visíveis apenas para o proprietário", hiddenSender: "Remetente privado",
+          shelfHeading: "Meias penduradas", shelfPrivacy: "Nomes visíveis apenas para o proprietário",
           ownerBanner: (code) => `Proprietário verificado · Código ${code}`, logoutBtn: "Sair",
           createHeroTitle: "Deixe seus amigos encherem sua lareira.",
           createHeroSubtitle: "Eles deixam meias com mensagem, conselho ou recomendação dentro. Você abre em 25 de dezembro.",
@@ -1023,9 +1018,9 @@
           contentLabel: (catName) => `Sua ${catName.toLowerCase()}`, submitHangBtn: "Pendurar meia na lareira",
           lockedMessage: (dateStr) => `Esta meia fica lacrada até ${dateStr} às 00:00. Ninguém pode ler o conteúdo antes disso.`,
           ownerOnlySenderNote: "Apenas você (como proprietário autenticado) pode ver quem deixou esta meia.",
-          toastCreated: (code) => `Lareira criada. Seu código único é ${code}`, toastHung: "Meia pendurada na lareira.",
-          toastOwnerOk: "Código verificado. Nomes agora visíveis.", toastCodeErr: "O código não corresponde a esta lareira.",
-          toastCopied: "Link copiado para a área de transferência.", toastStorySaved: "Cartão baixado. Envie no seu status ou story."
+          toastHung: "Meia pendurada na lareira.", toastOwnerOk: "Código verificado. Nomes agora visíveis.",
+          toastCodeErr: "O código não corresponde a esta lareira.", toastCopied: "Link copiado para a área de transferência.",
+          toastStorySaved: "Imagem baixada. Envie no seu status ou story."
         }
       };
 
@@ -1511,6 +1506,10 @@
         return `${window.location.origin}${window.location.pathname}?fp=${encodeURIComponent(state.fireplace.id)}`;
       }
 
+      function getSharePresetUrl() {
+        return SHARE_PRESET_IMAGES[state.theme] || SHARE_PRESET_IMAGES["warm-editorial"];
+      }
+
       function renderCodeSheetTexts() {
         const st = SHEET_TEXT[state.lang];
         const fp = state.fireplace;
@@ -1572,150 +1571,44 @@
         ctx.closePath();
       }
 
-      function drawCanvasBoot(ctx, x, y, scale, color) {
-        ctx.save();
-        ctx.translate(x, y);
-        ctx.scale(scale, scale);
-        ctx.fillStyle = color || "#b83b35";
-        ctx.beginPath();
-        ctx.moveTo(13, 9); ctx.lineTo(23, 9); ctx.lineTo(23, 24);
-        ctx.bezierCurveTo(23, 28, 31, 28, 31, 34);
-        ctx.bezierCurveTo(31, 38, 26, 40, 20, 40);
-        ctx.bezierCurveTo(14, 40, 11, 36, 11, 31);
-        ctx.closePath();
-        ctx.fill();
-        ctx.fillStyle = "#f3efe6";
-        roundedRectPath(ctx, 11, 2, 14, 7, 2.5);
-        ctx.fill();
-        ctx.restore();
-      }
-
-      async function buildStoryCardBlob() {
-        const fp = state.fireplace;
-        const shareUrl = buildShareUrl();
-        const pal = STORY_PALETTES[state.theme] || STORY_PALETTES["warm-editorial"];
-        try {
-          await Promise.all([
-            document.fonts.load('italic 92px "Instrument Serif"'),
-            document.fonts.load('500 38px "Inter"')
-          ]);
-        } catch (err) { /* fallback */ }
-
-        const W = 1080, H = 1920;
-        const canvas = document.createElement("canvas");
-        canvas.width = W; canvas.height = H;
-        const ctx = canvas.getContext("2d");
-        const serif = '"Instrument Serif", Georgia, serif';
-        const sans = '"Inter", -apple-system, "Segoe UI", sans-serif';
-
-        ctx.fillStyle = pal.bg;
-        ctx.fillRect(0, 0, W, H);
-
-        ctx.textAlign = "center";
-        ctx.fillStyle = pal.text;
-        ctx.font = `italic 92px ${serif}`;
-        ctx.fillText("Chimenea", W / 2, 210);
-
-        ctx.fillStyle = pal.muted;
-        ctx.font = `500 38px ${sans}`;
-        ctx.fillText(I18N[state.lang].fireplaceOf(fp.ownerName), W / 2, 282);
-
-        const cx = 76, cy = 360, cw = W - 152, ch = 900;
-        ctx.save();
-        ctx.fillStyle = pal.card;
-        roundedRectPath(ctx, cx, cy, cw, ch, 48);
-        ctx.fill();
-        ctx.clip();
-
-        const fx = W / 2 - 260, fy = cy + 60, fw = 520, fh = 320;
-        ctx.fillStyle = pal.mantel;
-        roundedRectPath(ctx, fx + 40, fy + 24, fw - 80, fh - 40, 18);
-        ctx.fill();
-
-        ctx.strokeStyle = pal.leaf;
-        ctx.lineWidth = 18;
-        ctx.lineCap = "round";
-        ctx.beginPath();
-        ctx.moveTo(fx + 20, fy + 52);
-        ctx.quadraticCurveTo(fx + fw / 2, fy + 115, fx + fw - 20, fy + 52);
-        ctx.stroke();
-
-        ctx.fillStyle = pal.hearth;
-        roundedRectPath(ctx, fx + 100, fy + 115, fw - 200, 185, 42);
-        ctx.fill();
-        ctx.fillStyle = pal.inner;
-        roundedRectPath(ctx, fx + 125, fy + 135, fw - 250, 165, 32);
-        ctx.fill();
-
-        ctx.fillStyle = pal.flameOut;
-        ctx.beginPath(); ctx.arc(W / 2, fy + 245, 58, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = pal.flameMid;
-        ctx.beginPath(); ctx.arc(W / 2, fy + 255, 38, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = pal.flameCore;
-        ctx.beginPath(); ctx.arc(W / 2, fy + 265, 20, 0, Math.PI * 2); ctx.fill();
-
-        const boots = (fp.stockings || []).slice(0, 6);
-        if (boots.length) {
-          const gap = Math.min(110, (cw - 160) / boots.length);
-          const startX = W / 2 - ((boots.length - 1) * gap) / 2 - 42;
-          boots.forEach((b, i) => drawCanvasBoot(ctx, startX + i * gap, fy + 335, 2.4, b.color));
-        }
-
-        ctx.fillStyle = pal.text;
-        ctx.font = `600 40px ${sans}`;
-        ctx.fillText(I18N[state.lang].stockingsCount((fp.stockings || []).length), W / 2, cy + 755);
-
-        ctx.fillStyle = pal.muted;
-        ctx.font = `400 32px ${sans}`;
-        ctx.fillText("Se abren el 25 de diciembre de 2026.", W / 2, cy + 818);
-        ctx.restore();
-
-        ctx.fillStyle = pal.soft;
-        roundedRectPath(ctx, 90, 1340, W - 180, 114, 999);
-        ctx.fill();
-        ctx.fillStyle = pal.text;
-        ctx.font = `600 30px ${sans}`;
-        const shortUrl = fp.id ? `…/?fp=${fp.id}` : shareUrl.replace(/^https?:\/\//, "");
-        ctx.fillText(shortUrl, W / 2, 1409);
-
-        ctx.fillStyle = pal.muted;
-        ctx.font = `500 32px ${sans}`;
-        ctx.fillText("Deja tu bota antes del 25 de diciembre", W / 2, 1545);
-
-        return await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
-      }
-
       async function shareStoryCard(platform) {
         const shareUrl = buildShareUrl();
-        const blob = await buildStoryCardBlob();
-        if (!blob) {
-          await copyText(shareUrl);
-          showToast(I18N[state.lang].toastCopied);
-          return;
-        }
-        const file = new File([blob], `chimenea-${state.fireplace.id || "story"}.png`, { type: "image/png" });
-        if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
-          try {
+        const title = I18N[state.lang].fireplaceOf(state.fireplace.ownerName);
+        const presetUrl = getSharePresetUrl();
+
+        try {
+          const res = await fetch(presetUrl, { cache: "no-store" });
+          if (!res.ok) throw new Error("fetch failed");
+          const blob = await res.blob();
+          const ext = blob.type === "image/webp" ? "webp" : "png";
+          const file = new File([blob], `chimenea-${state.fireplace.id || "story"}.${ext}`, {
+            type: blob.type || "image/png"
+          });
+
+          if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
             await navigator.share({
-              title: I18N[state.lang].fireplaceOf(state.fireplace.ownerName),
-              text: `${I18N[state.lang].fireplaceOf(state.fireplace.ownerName)} — ${shareUrl}`,
+              title,
+              text: `${title} — ${shareUrl}`,
               files: [file]
             });
             return;
-          } catch (err) {
-            if (err && err.name === "AbortError") return;
           }
+
+          await copyText(shareUrl);
+          const objUrl = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = objUrl;
+          a.download = `chimenea-${platform}-${state.fireplace.id || "story"}.${ext}`;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(objUrl), 4000);
+          showToast(I18N[state.lang].toastStorySaved);
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+          await copyText(shareUrl);
+          showToast(I18N[state.lang].toastCopied);
         }
-        await copyText(shareUrl);
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement("a");
-        a.href = url;
-        a.download = `chimenea-${platform}-${state.fireplace.id || "story"}.png`;
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        setTimeout(() => URL.revokeObjectURL(url), 4000);
-        showToast(I18N[state.lang].toastStorySaved);
       }
 
       async function saveCodeAsImage() {
@@ -1797,17 +1690,13 @@
 
       function updateShareModalLinks() {
         const shareUrl = buildShareUrl();
-        document.getElementById("share-url-input").value = shareUrl;
-        buildStoryCardBlob().then((blob) => {
-          if (!blob) return;
-          const thumb = document.getElementById("share-story-thumb");
-          if (!thumb) return;
-          const prev = thumb.dataset.objUrl;
-          if (prev) URL.revokeObjectURL(prev);
-          const objUrl = URL.createObjectURL(blob);
-          thumb.dataset.objUrl = objUrl;
-          thumb.src = objUrl;
-        }).catch(() => {});
+        const shareUrlInput = document.getElementById("share-url-input");
+        if (shareUrlInput) shareUrlInput.value = shareUrl;
+
+        const thumb = document.getElementById("share-story-thumb");
+        if (thumb) {
+          thumb.src = getSharePresetUrl();
+        }
       }
 
       function renderAllUI() {
@@ -2016,6 +1905,7 @@
           chip.addEventListener("click", () => {
             const chosen = chip.getAttribute("data-theme-choice") || "warm-editorial";
             applyTheme(chosen);
+            updateShareModalLinks();
             closeModal("modal-colors");
             if (state.isOwnerAuthenticated && state.fireplace.id) {
               state.fireplace.theme = chosen;
