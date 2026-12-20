@@ -1,4 +1,4 @@
-
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
@@ -189,15 +189,9 @@
     }
 
     @keyframes snowFall {
-      0% {
-        transform: translate3d(0, -12px, 0);
-      }
-      50% {
-        transform: translate3d(12px, 50vh, 0);
-      }
-      100% {
-        transform: translate3d(-8px, 105vh, 0);
-      }
+      0% { transform: translate3d(0, -12px, 0); }
+      50% { transform: translate3d(12px, 50vh, 0); }
+      100% { transform: translate3d(-8px, 105vh, 0); }
     }
 
     /* Top navigation bar */
@@ -244,13 +238,8 @@
       transition: transform 0.15s ease, background-color 0.2s ease, opacity 0.2s ease;
     }
 
-    .icon-btn:hover {
-      background-color: var(--bg-surface-soft);
-    }
-
-    .icon-btn:active {
-      transform: scale(0.95);
-    }
+    .icon-btn:hover { background-color: var(--bg-surface-soft); }
+    .icon-btn:active { transform: scale(0.95); }
 
     .lang-btn {
       height: 34px;
@@ -266,13 +255,8 @@
       transition: background-color 0.2s ease;
     }
 
-    .lang-btn:hover {
-      background-color: var(--bg-surface-soft);
-    }
-
-    .sound-muted-line {
-      opacity: 0.45;
-    }
+    .lang-btn:hover { background-color: var(--bg-surface-soft); }
+    .sound-muted-line { opacity: 0.45; }
 
     /* Views */
     .view-section {
@@ -288,14 +272,8 @@
     }
 
     @keyframes fadeSlideUp {
-      from {
-        opacity: 0;
-        transform: translateY(8px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     /* Fireplace stage & floating "Colores" pill */
@@ -334,17 +312,9 @@
       100% { transform: scaleY(1.08) translateY(-2px); opacity: 1; }
     }
 
-    .ember-dot {
-      animation: emberRise 2.4s ease-out infinite;
-    }
-
-    .ember-dot--2 {
-      animation-delay: 0.8s;
-    }
-
-    .ember-dot--3 {
-      animation-delay: 1.6s;
-    }
+    .ember-dot { animation: emberRise 2.4s ease-out infinite; }
+    .ember-dot--2 { animation-delay: 0.8s; }
+    .ember-dot--3 { animation-delay: 1.6s; }
 
     @keyframes emberRise {
       0% { transform: translateY(0) scale(1); opacity: 0.85; }
@@ -375,7 +345,7 @@
       transform: translateY(-1px);
     }
 
-    /* Hung stockings shelf (only visible when count > 0) */
+    /* Hung stockings shelf */
     .stockings-shelf {
       width: 100%;
       max-width: 480px;
@@ -386,9 +356,7 @@
       border: 1px solid var(--border-subtle);
     }
 
-    .stockings-shelf.is-empty {
-      display: none;
-    }
+    .stockings-shelf.is-empty { display: none; }
 
     .stockings-shelf-header {
       display: flex;
@@ -434,9 +402,7 @@
       animation: stockingSwing 3.4s ease-in-out infinite;
     }
 
-    .stocking-item-btn:nth-child(even) .stocking-sway {
-      animation-delay: 0.9s;
-    }
+    .stocking-item-btn:nth-child(even) .stocking-sway { animation-delay: 0.9s; }
 
     @keyframes stockingSwing {
       0%, 100% { transform: rotate(-2.5deg); }
@@ -470,23 +436,23 @@
     /* Fireplace metadata & action buttons */
     .fireplace-meta {
       width: 100%;
-      max-width: 440px;
-      margin-top: 16px;
-      text-align: center;
+      max-width: 480px;
+      margin-top: 22px;
+      text-align: left;
     }
 
     .fireplace-title {
       margin: 0;
       font-family: "Instrument Serif", Georgia, serif;
       font-style: italic;
-      font-size: 36px;
-      line-height: 1.12;
+      font-size: 34px;
+      line-height: 1.1;
       letter-spacing: -0.02em;
       font-weight: 400;
     }
 
     .fireplace-created {
-      margin: 6px 0 12px;
+      margin: 6px 0 14px;
       font-size: 13px;
       color: var(--text-muted);
     }
@@ -495,13 +461,13 @@
       height: 1px;
       width: 100%;
       background-color: var(--border-subtle);
-      margin: 12px 0;
+      margin: 14px 0;
     }
 
     .status-count {
       margin: 0;
       font-size: 14px;
-      font-weight: 600;
+      font-weight: 500;
       color: var(--text-main);
     }
 
@@ -524,16 +490,11 @@
       gap: 8px;
     }
 
-    .owner-pill-banner.is-visible {
-      display: flex;
-    }
+    .owner-pill-banner.is-visible { display: flex; }
 
     .primary-actions-row {
-      margin-top: 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
+      margin-top: 22px;
+      display: block;
     }
 
     .btn-primary {
@@ -554,13 +515,14 @@
       transition: background-color 0.2s ease, transform 0.14s ease;
     }
 
-    .btn-primary:hover {
-      background-color: var(--accent-hover);
+    .primary-actions-row .btn-primary {
+      width: 100%;
+      height: 54px;
+      font-size: 15px;
     }
 
-    .btn-primary:active {
-      transform: scale(0.98);
-    }
+    .btn-primary:hover { background-color: var(--accent-hover); }
+    .btn-primary:active { transform: scale(0.98); }
 
     .link-underline-btn {
       background: transparent;
@@ -575,16 +537,14 @@
       white-space: nowrap;
     }
 
-    .link-underline-btn:hover {
-      opacity: 0.75;
-    }
+    .link-underline-btn:hover { opacity: 0.75; }
 
     .secondary-links-stack {
       margin-top: 18px;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 10px;
+      gap: 14px;
     }
 
     .subtle-code-link {
@@ -598,11 +558,9 @@
       cursor: pointer;
     }
 
-    .subtle-code-link:hover {
-      color: var(--text-main);
-    }
+    .subtle-code-link:hover { color: var(--text-main); }
 
-    /* Special "Create Your Fireplace" landing view */
+    /* Create landing view */
     .create-landing {
       width: 100%;
       max-width: 460px;
@@ -652,29 +610,10 @@
       animation: ornamentBob 3.8s ease-in-out infinite;
     }
 
-    .ornament-float--top-left {
-      top: 18px;
-      left: 0;
-      animation-delay: 0s;
-    }
-
-    .ornament-float--top-right {
-      top: 8px;
-      right: 0;
-      animation-delay: 0.7s;
-    }
-
-    .ornament-float--bottom-left {
-      bottom: 54px;
-      left: -4px;
-      animation-delay: 1.4s;
-    }
-
-    .ornament-float--bottom-right {
-      bottom: 62px;
-      right: -4px;
-      animation-delay: 2.1s;
-    }
+    .ornament-float--top-left { top: 18px; left: 0; animation-delay: 0s; }
+    .ornament-float--top-right { top: 8px; right: 0; animation-delay: 0.7s; }
+    .ornament-float--bottom-left { bottom: 54px; left: -4px; animation-delay: 1.4s; }
+    .ornament-float--bottom-right { bottom: 62px; right: -4px; animation-delay: 2.1s; }
 
     @keyframes ornamentBob {
       0%, 100% { transform: translateY(0) rotate(-3deg); }
@@ -690,9 +629,7 @@
       text-align: left;
     }
 
-    .field-group {
-      margin-bottom: 14px;
-    }
+    .field-group { margin-bottom: 14px; }
 
     .field-label {
       display: block;
@@ -715,14 +652,8 @@
       transition: border-color 0.2s ease;
     }
 
-    .text-input:focus, .select-input:focus, .textarea-input:focus {
-      border-color: var(--accent);
-    }
-
-    .textarea-input {
-      min-height: 96px;
-      resize: vertical;
-    }
+    .text-input:focus, .select-input:focus, .textarea-input:focus { border-color: var(--accent); }
+    .textarea-input { min-height: 96px; resize: vertical; }
 
     .palette-grid {
       display: grid;
@@ -809,7 +740,6 @@
       cursor: pointer;
     }
 
-    /* Category selector (strictly 3 options: Mensaje, Consejo, Recomendación) */
     .category-pills {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -872,9 +802,7 @@
       z-index: 60;
     }
 
-    .modal-backdrop.is-open {
-      display: flex;
-    }
+    .modal-backdrop.is-open { display: flex; }
 
     .modal-card {
       width: 100%;
@@ -950,25 +878,7 @@
       cursor: pointer;
     }
 
-    .social-btn:hover {
-      background-color: var(--bg-surface-soft);
-    }
-
-    .code-display-box {
-      padding: 12px;
-      border-radius: 16px;
-      background-color: var(--bg-surface-soft);
-      border: 1px dashed var(--border-subtle);
-      text-align: center;
-      margin-bottom: 14px;
-    }
-
-    .code-display-value {
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      color: var(--accent);
-    }
+    .social-btn:hover { background-color: var(--bg-surface-soft); }
 
     .lock-callout {
       padding: 14px;
@@ -980,7 +890,6 @@
       margin-top: 10px;
     }
 
-    /* Toast notification */
     .toast-msg {
       position: fixed;
       left: 50%;
@@ -1005,16 +914,10 @@
       opacity: 1;
       transform: translate(-50%, 0);
     }
+
     [hidden] { display: none !important; }
-
     .visitor-create-btn { margin: 0 auto; max-width: 100%; }
-
-    .boot-preview {
-      display: flex;
-      justify-content: center;
-      padding: 6px 0 12px;
-    }
-
+    .boot-preview { display: flex; justify-content: center; padding: 6px 0 12px; }
     .boot-preview .stocking-sway { animation-duration: 3s; }
 
     .stocking-style-row {
@@ -1040,7 +943,6 @@
     }
 
     .style-btn:hover { transform: translateY(-1px); }
-
     .style-btn.is-selected {
       border-color: var(--text-main);
       background-color: var(--accent-soft);
@@ -1055,7 +957,6 @@
     }
 
     .stocking-sender-label.is-mine { color: var(--accent); font-weight: 600; }
-
     .inspect-boot { display: flex; justify-content: center; margin: 4px 0 12px; }
 
     .btn-outline.btn-danger-outline {
@@ -1070,54 +971,6 @@
       color: #fff;
     }
 
-    /* ===== Abeto-style main screen ===== */
-    .fireplace-meta {
-      max-width: 480px;
-      margin-top: 22px;
-      text-align: left;
-    }
-
-    .fireplace-title {
-      font-size: 34px;
-      line-height: 1.1;
-    }
-
-    .fireplace-created {
-      margin: 6px 0 14px;
-    }
-
-    .status-divider {
-      margin: 14px 0;
-    }
-
-    .status-count {
-      font-weight: 500;
-      font-size: 14px;
-    }
-
-    .primary-actions-row {
-      margin-top: 22px;
-      display: block;
-    }
-
-    .primary-actions-row .btn-primary {
-      width: 100%;
-      height: 54px;
-      font-size: 15px;
-    }
-
-    .secondary-links-stack {
-      margin-top: 18px;
-      gap: 14px;
-    }
-
-    .secondary-links-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 22px;
-    }
-
     .access-link-btn {
       background: transparent;
       border: none;
@@ -1130,11 +983,8 @@
       cursor: pointer;
     }
 
-    .access-link-btn:hover {
-      opacity: 0.72;
-    }
+    .access-link-btn:hover { opacity: 0.72; }
 
-    /* ===== Bottom sheet for the access code ===== */
     .modal-backdrop.sheet-backdrop {
       align-items: flex-end;
       justify-content: center;
@@ -1289,14 +1139,7 @@
       transition: background-color 0.2s ease;
     }
 
-    .btn-outline:hover {
-      background-color: var(--bg-surface-soft);
-    }
-
-    .sheet-switch-link {
-      display: block;
-      margin: 14px auto 0;
-    }
+    .btn-outline:hover { background-color: var(--bg-surface-soft); }
 
     @media (prefers-reduced-motion: reduce) {
       .modal-backdrop.sheet-backdrop.is-open .sheet-card { animation: none; }
@@ -1327,50 +1170,30 @@
     <section id="view-fireplace" class="view-section is-active" aria-label="Chimenea principal">
       <div class="fireplace-stage">
         <svg id="fireplace-svg" class="fireplace-svg" viewBox="0 0 500 310" role="img" aria-label="Chimenea navideña con fuego y guirnalda">
-          <!-- Back wall recess -->
           <rect x="78" y="34" width="344" height="248" rx="14" fill="var(--mantel-main)" opacity="0.55" />
-
-          <!-- Garland across mantel -->
           <path d="M 52 76 Q 150 116 250 82 Q 350 116 448 76" fill="none" stroke="var(--garland-leaf)" stroke-width="11" stroke-linecap="round" />
           <circle cx="115" cy="94" r="5" fill="var(--garland-berry)" />
           <circle cx="185" cy="96" r="5" fill="#eab308" />
           <circle cx="250" cy="83" r="5.5" fill="var(--garland-berry)" />
           <circle cx="315" cy="96" r="5" fill="#eab308" />
           <circle cx="385" cy="94" r="5" fill="var(--garland-berry)" />
-
-          <!-- Left & Right columns -->
           <rect x="66" y="106" width="46" height="178" rx="6" fill="var(--mantel-main)" />
           <rect x="66" y="106" width="12" height="178" rx="4" fill="var(--mantel-dark)" opacity="0.55" />
-
           <rect x="388" y="106" width="46" height="178" rx="6" fill="var(--mantel-main)" />
           <rect x="422" y="106" width="12" height="178" rx="4" fill="var(--mantel-dark)" opacity="0.55" />
-
-          <!-- Mantel shelf -->
           <rect x="36" y="54" width="428" height="22" rx="8" fill="var(--mantel-main)" />
           <rect x="44" y="74" width="412" height="7" rx="3.5" fill="var(--mantel-dark)" />
-
-          <!-- Firebox -->
           <path d="M 122 284 L 122 174 Q 122 126 250 126 Q 378 126 378 174 L 378 284 Z" fill="var(--hearth-wall)" />
           <path d="M 142 284 L 142 182 Q 142 144 250 144 Q 358 144 358 182 L 358 284 Z" fill="var(--hearth-inner)" />
-
-          <!-- Fire glow -->
           <ellipse cx="250" cy="246" rx="76" ry="26" fill="var(--flame-outer)" opacity="0.22" />
-
-          <!-- Logs -->
           <rect x="196" y="254" width="108" height="13" rx="6.5" transform="rotate(-7 250 260)" fill="#5c3a28" />
           <rect x="196" y="254" width="108" height="13" rx="6.5" transform="rotate(7 250 260)" fill="#43281b" />
-
-          <!-- Animated flames -->
           <path class="flame-outer" d="M 250 158 C 276 190, 294 218, 282 252 C 274 268, 226 268, 218 252 C 206 218, 224 190, 250 158 Z" fill="var(--flame-outer)" />
           <path class="flame-inner" d="M 250 186 C 266 208, 274 228, 266 250 C 259 262, 241 262, 234 250 C 226 228, 234 208, 250 186 Z" fill="var(--flame-mid)" />
           <path d="M 250 214 C 258 226, 261 238, 257 250 C 253 256, 247 256, 243 250 C 239 238, 242 226, 250 214 Z" fill="var(--flame-core)" />
-
-          <!-- Embers -->
           <circle class="ember-dot" cx="232" cy="210" r="2.4" fill="var(--flame-mid)" />
           <circle class="ember-dot ember-dot--2" cx="254" cy="198" r="2" fill="var(--flame-core)" />
           <circle class="ember-dot ember-dot--3" cx="272" cy="214" r="2.2" fill="var(--flame-outer)" />
-
-          <!-- Hearth base -->
           <rect x="42" y="282" width="416" height="14" rx="6" fill="var(--mantel-main)" />
           <rect x="52" y="294" width="396" height="6" rx="3" fill="var(--mantel-dark)" />
         </svg>
@@ -1383,7 +1206,6 @@
         </button>
       </div>
 
-      <!-- Hung Stockings List (starts hidden when 0 stockings) -->
       <div id="stockings-shelf" class="stockings-shelf is-empty">
         <div class="stockings-shelf-header">
           <span id="shelf-heading">Botas colgadas</span>
@@ -1392,13 +1214,10 @@
         <ul id="stockings-list" class="stockings-list"></ul>
       </div>
 
-      <!-- Fireplace Metadata & Actions -->
       <div class="fireplace-meta">
         <h1 id="fireplace-heading" class="fireplace-title">La chimenea de Grismardy</h1>
         <p id="fireplace-created-label" class="fireplace-created">Creada el 17 de diciembre de 2026</p>
-
         <div class="status-divider"></div>
-
         <p id="stockings-count-label" class="status-count">0 botas colgadas en la chimenea</p>
         <p id="unlock-countdown-label" class="status-countdown">Se abren el 25 de diciembre de 2026.</p>
 
@@ -1426,7 +1245,7 @@
       </div>
     </section>
 
-    <!-- VIEW 2: "Create Your Fireplace" Special Landing View -->
+    <!-- VIEW 2: Create Fireplace -->
     <section id="view-create" class="view-section" aria-label="Crear tu chimenea">
       <div class="create-landing">
         <h1 id="create-hero-title" class="create-hero-title">Deja que tus amigos llenen tu chimenea.</h1>
@@ -1462,26 +1281,11 @@
           <div class="field-group">
             <span id="create-palette-label" class="field-label">Elige la paleta de colores de tu chimenea</span>
             <div class="palette-grid" id="create-palette-grid">
-              <button type="button" class="palette-chip is-selected" data-theme-choice="warm-editorial">
-                <span class="palette-dot palette-dot--warm"></span>
-                <span>Crema</span>
-              </button>
-              <button type="button" class="palette-chip" data-theme-choice="nordic-sage">
-                <span class="palette-dot palette-dot--sage"></span>
-                <span>Salvia</span>
-              </button>
-              <button type="button" class="palette-chip" data-theme-choice="petrol-cream">
-                <span class="palette-dot palette-dot--petrol"></span>
-                <span>Petróleo</span>
-              </button>
-              <button type="button" class="palette-chip" data-theme-choice="burgundy-sand">
-                <span class="palette-dot palette-dot--burgundy"></span>
-                <span>Borgoña</span>
-              </button>
-              <button type="button" class="palette-chip" data-theme-choice="midnight-gold">
-                <span class="palette-dot palette-dot--midnight"></span>
-                <span>Noche</span>
-              </button>
+              <button type="button" class="palette-chip is-selected" data-theme-choice="warm-editorial"><span class="palette-dot palette-dot--warm"></span><span>Crema</span></button>
+              <button type="button" class="palette-chip" data-theme-choice="nordic-sage"><span class="palette-dot palette-dot--sage"></span><span>Salvia</span></button>
+              <button type="button" class="palette-chip" data-theme-choice="petrol-cream"><span class="palette-dot palette-dot--petrol"></span><span>Petróleo</span></button>
+              <button type="button" class="palette-chip" data-theme-choice="burgundy-sand"><span class="palette-dot palette-dot--burgundy"></span><span>Borgoña</span></button>
+              <button type="button" class="palette-chip" data-theme-choice="midnight-gold"><span class="palette-dot palette-dot--midnight"></span><span>Noche</span></button>
             </div>
           </div>
 
@@ -1516,9 +1320,7 @@
         <h2 id="modal-hang-title" class="modal-title">Dejar una bota</h2>
         <button type="button" class="modal-close-btn" data-close-modal="modal-hang" aria-label="Cerrar">&times;</button>
       </div>
-      <p id="modal-hang-desc" class="modal-desc">
-        Tu nombre es obligatorio y solo podrá verlo el propietario de la chimenea. El contenido se abrirá el 25 de diciembre.
-      </p>
+      <p id="modal-hang-desc" class="modal-desc">Tu nombre es obligatorio y solo podrá verlo el propietario de la chimenea. El contenido se abrirá el 25 de diciembre.</p>
 
       <form id="hang-stocking-form">
         <div class="field-group">
@@ -1574,7 +1376,7 @@
     </div>
   </div>
 
-  <!-- MODAL 3: Access code (bottom sheet) -->
+  <!-- MODAL 3: Access code -->
   <div id="modal-code" class="modal-backdrop sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-code-title">
     <div class="modal-card sheet-card">
       <div class="sheet-handle" aria-hidden="true"></div>
@@ -1584,9 +1386,7 @@
           <h2 id="modal-code-title" class="sheet-title">Guarda tu código de acceso</h2>
           <button type="button" class="modal-close-btn" data-close-modal="modal-code" aria-label="Cerrar">&times;</button>
         </div>
-        <p id="modal-code-desc" class="sheet-desc">
-          Con este código entras a tu chimenea desde cualquier teléfono y abres tus botas el 25. Si pierdes el código de acceso, no hay forma de recuperarlo.
-        </p>
+        <p id="modal-code-desc" class="sheet-desc">Con este código entras a tu chimenea desde cualquier teléfono y abres tus botas el 25. Si pierdes el código de acceso, no hay forma de recuperarlo.</p>
 
         <div class="code-ticket">
           <div class="code-ticket-main">
@@ -1636,9 +1436,7 @@
           <h2 id="enter-sheet-title" class="sheet-title">Entra con tu código</h2>
           <button type="button" class="modal-close-btn" data-close-modal="modal-code" aria-label="Cerrar">&times;</button>
         </div>
-        <p id="enter-sheet-desc" class="sheet-desc">
-          Ingresa el código de acceso de la chimenea que creaste para abrirla, ver quién dejó cada bota y abrirlas el 25.
-        </p>
+        <p id="enter-sheet-desc" class="sheet-desc">Ingresa el código de acceso de esta chimenea para ver quién dejó cada bota y abrirlas el 25.</p>
         <form id="verify-code-form">
           <div class="field-group">
             <label id="enter-code-label" for="access-code-input" class="field-label">Código de acceso</label>
@@ -1650,16 +1448,14 @@
     </div>
   </div>
 
-  <!-- MODAL 4: Share Modal -->
+  <!-- MODAL 4: Share -->
   <div id="modal-share" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-share-title">
     <div class="modal-card">
       <div class="modal-header">
         <h2 id="modal-share-title" class="modal-title">Compartir chimenea</h2>
         <button type="button" class="modal-close-btn" data-close-modal="modal-share" aria-label="Cerrar">&times;</button>
       </div>
-      <p id="modal-share-desc" class="modal-desc">
-        Comparte este enlace para que tus amigos cuelguen su bota con un mensaje, consejo o recomendación.
-      </p>
+      <p id="modal-share-desc" class="modal-desc">Comparte este enlace para que tus amigos cuelguen su bota con un mensaje, consejo o recomendación.</p>
 
       <div class="share-link-box">
         <input id="share-url-input" type="text" class="text-input" readonly />
@@ -1674,7 +1470,7 @@
     </div>
   </div>
 
-  <!-- MODAL 5: Colors Selector Modal -->
+  <!-- MODAL 5: Colors -->
   <div id="modal-colors" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-colors-title">
     <div class="modal-card">
       <div class="modal-header">
@@ -1683,60 +1479,37 @@
       </div>
       <p class="modal-desc">Elige una paleta para la chimenea y el entorno.</p>
       <div class="palette-grid" id="modal-palette-grid">
-        <button type="button" class="palette-chip is-selected" data-theme-choice="warm-editorial">
-          <span class="palette-dot palette-dot--warm"></span>
-          <span>Crema</span>
-        </button>
-        <button type="button" class="palette-chip" data-theme-choice="nordic-sage">
-          <span class="palette-dot palette-dot--sage"></span>
-          <span>Salvia</span>
-        </button>
-        <button type="button" class="palette-chip" data-theme-choice="petrol-cream">
-          <span class="palette-dot palette-dot--petrol"></span>
-          <span>Petróleo</span>
-        </button>
-        <button type="button" class="palette-chip" data-theme-choice="burgundy-sand">
-          <span class="palette-dot palette-dot--burgundy"></span>
-          <span>Borgoña</span>
-        </button>
-        <button type="button" class="palette-chip" data-theme-choice="midnight-gold">
-          <span class="palette-dot palette-dot--midnight"></span>
-          <span>Noche</span>
-        </button>
+        <button type="button" class="palette-chip is-selected" data-theme-choice="warm-editorial"><span class="palette-dot palette-dot--warm"></span><span>Crema</span></button>
+        <button type="button" class="palette-chip" data-theme-choice="nordic-sage"><span class="palette-dot palette-dot--sage"></span><span>Salvia</span></button>
+        <button type="button" class="palette-chip" data-theme-choice="petrol-cream"><span class="palette-dot palette-dot--petrol"></span><span>Petróleo</span></button>
+        <button type="button" class="palette-chip" data-theme-choice="burgundy-sand"><span class="palette-dot palette-dot--burgundy"></span><span>Borgoña</span></button>
+        <button type="button" class="palette-chip" data-theme-choice="midnight-gold"><span class="palette-dot palette-dot--midnight"></span><span>Noche</span></button>
       </div>
     </div>
   </div>
 
-  <!-- MODAL 6: Help Modal -->
+  <!-- MODAL 6: Help -->
   <div id="modal-help" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-help-title">
     <div class="modal-card">
       <div class="modal-header">
         <h2 id="modal-help-title" class="modal-title">Cómo funciona Chimenea</h2>
         <button type="button" class="modal-close-btn" data-close-modal="modal-help" aria-label="Cerrar">&times;</button>
       </div>
-      <p class="modal-desc">
-        1. Cada chimenea inicia vacía (0 botas) y muestra una bota solo cuando alguien deja una.
-      </p>
-      <p class="modal-desc">
-        2. Al dejar una bota, debes escribir tu nombre y elegir entre <strong>Mensaje</strong>, <strong>Consejo</strong> o <strong>Recomendación</strong>.
-      </p>
-      <p class="modal-desc">
-        3. También puedes elegir el color y el estilo de tu bota. El mensaje de cada bota permanece bloqueado hasta el <strong>25 de diciembre de 2026</strong>.
-      </p>
+      <p class="modal-desc">1. Cada chimenea inicia vacía (0 botas) y muestra una bota solo cuando alguien deja una.</p>
+      <p class="modal-desc">2. Al dejar una bota, debes escribir tu nombre y elegir entre <strong>Mensaje</strong>, <strong>Consejo</strong> o <strong>Recomendación</strong>.</p>
+      <p class="modal-desc">3. También puedes elegir el color y el estilo de tu bota. El mensaje de cada bota permanece bloqueado hasta el <strong>25 de diciembre de 2026</strong>.</p>
       <button type="button" data-close-modal="modal-help" class="btn-primary">Entendido</button>
     </div>
   </div>
 
-  <!-- MODAL 7: Donation Modal -->
+  <!-- MODAL 7: Donation -->
   <div id="modal-donate" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-donate-title">
     <div class="modal-card">
       <div class="modal-header">
         <h2 id="modal-donate-title" class="modal-title">Apóyame con una donación</h2>
         <button type="button" class="modal-close-btn" data-close-modal="modal-donate" aria-label="Cerrar">&times;</button>
       </div>
-      <p class="modal-desc">
-        Chimenea es gratuita y está diseñada para compartir mensajes, consejos y recomendaciones en Navidad. ¡Gracias por ser parte!
-      </p>
+      <p class="modal-desc">Chimenea es gratuita y está diseñada para compartir mensajes, consejos y recomendaciones en Navidad. ¡Gracias por ser parte!</p>
       <button id="donate-thanks-btn" type="button" class="btn-primary">Enviar un saludo navideño</button>
     </div>
   </div>
@@ -1750,21 +1523,6 @@
       const UNLOCK_DATE = new Date(2026, 11, 25, 0, 0, 0);
       const STORAGE_PREFIX = "chimenea_app_v2_";
       const ACTIVE_ID_KEY = STORAGE_PREFIX + "active_fireplace_id";
-      const MY_OWNER_KEY = STORAGE_PREFIX + "my_owner_fp";
-
-      function saveMyOwnerFp(id, code) {
-        try {
-          localStorage.setItem(MY_OWNER_KEY, JSON.stringify({ id, code }));
-        } catch (err) { /* ignore */ }
-      }
-
-      function getMyOwnerFp() {
-        try {
-          return JSON.parse(localStorage.getItem(MY_OWNER_KEY));
-        } catch (err) {
-          return null;
-        }
-      }
 
       const CATEGORIES = {
         message: { es: "Mensaje", en: "Message", pt: "Mensagem", placeholderEs: "Escribe tu mensaje navideño...", placeholderEn: "Write your holiday message...", placeholderPt: "Escreva sua mensagem de Natal..." },
@@ -1774,142 +1532,77 @@
 
       const I18N = {
         es: {
-          brand: "Chimenea",
-          colors: "Colores",
-          fireplaceOf: (owner) => `La chimenea de ${owner}`,
-          createdOn: (dateStr) => `Creada el ${dateStr}`,
+          brand: "Chimenea", colors: "Colores", fireplaceOf: (owner) => `La chimenea de ${owner}`, createdOn: (dateStr) => `Creada el ${dateStr}`,
           stockingsCount: (n) => n === 1 ? "1 bota colgada en la chimenea" : `${n} botas colgadas en la chimenea`,
           unlockDateLabel: "Se abren el 25 de diciembre de 2026.",
           countdownPrefix: (d) => d <= 1 ? "Se abren mañana, el 25 de diciembre." : `Se abren en ${d} días, el 25 de diciembre.`,
           unlockedLabel: "¡Ya es 25 de diciembre de 2026! Las botas están listas para abrirse.",
-          shareBtn: "Compartir mi chimenea",
-          hangLink: "Dejar una bota",
-          createLink: "Crea la tuya",
-          accessCodeLink: "Mi código de acceso",
-          shelfHeading: "Botas colgadas",
-          shelfPrivacy: "Nombres visibles solo para el propietario",
-          hiddenSender: "Remitente privado",
-          ownerBanner: (code) => `Propietario verificado · Código ${code}`,
-          logoutBtn: "Salir",
+          shareBtn: "Compartir mi chimenea", hangLink: "Dejar una bota", createLink: "Crea la tuya", accessCodeLink: "Mi código de acceso",
+          shelfHeading: "Botas colgadas", shelfPrivacy: "Nombres visibles solo para el propietario", hiddenSender: "Remitente privado",
+          ownerBanner: (code) => `Propietario verificado · Código ${code}`, logoutBtn: "Salir",
           createHeroTitle: "Deja que tus amigos llenen tu chimenea.",
           createHeroSubtitle: "Te dejan botas con un mensaje, consejo o recomendación dentro. Las abres el 25 de diciembre.",
-          ownerNameLabel: "Tu nombre (propietario de la chimenea)",
-          createPaletteLabel: "Elige la paleta de colores de tu chimenea",
-          submitCreateBtn: "Crear mi chimenea",
-          alreadyPrefix: "¿Ya tienes una chimenea?",
-          alreadyCta: "Entra con tu código",
-          donationAsk: "¿Te gusta Chimenea?",
-          donationCta: "Apóyame con una donación",
-          backFireplace: "Volver a la chimenea actual",
-          senderNameLabel: "Tu nombre (obligatorio)",
-          categoryLabel: "Elige qué quieres dejar",
-          stockingColorLabel: "Color de tu bota",
-          contentLabel: (catName) => `Tu ${catName.toLowerCase()}`,
-          submitHangBtn: "Colgar bota en la chimenea",
+          ownerNameLabel: "Tu nombre (propietario de la chimenea)", createPaletteLabel: "Elige la paleta de colores de tu chimenea",
+          submitCreateBtn: "Crear mi chimenea", alreadyPrefix: "¿Ya tienes una chimenea?", alreadyCta: "Entra con tu código",
+          donationAsk: "¿Te gusta Chimenea?", donationCta: "Apóyame con una donación", backFireplace: "Volver a la chimenea actual",
+          senderNameLabel: "Tu nombre (obligatorio)", categoryLabel: "Elige qué quieres dejar", stockingColorLabel: "Color de tu bota",
+          contentLabel: (catName) => `Tu ${catName.toLowerCase()}`, submitHangBtn: "Colgar bota en la chimenea",
           lockedMessage: (dateStr) => `Esta bota está sellada hasta el ${dateStr} a las 00:00. Nadie puede leer su contenido antes de esa fecha.`,
           ownerOnlySenderNote: "Solo tú (como propietario autenticado) puedes ver el nombre de quien dejó esta bota.",
-          toastCreated: (code) => `Chimenea creada. Tu código único es ${code}`,
-          toastHung: "Bota colgada en la chimenea.",
-          toastOwnerOk: "Código verificado. Ahora ves los nombres de los remitentes.",
-          toastCodeErr: "El código no coincide con esta chimenea.",
+          toastCreated: (code) => `Chimenea creada. Tu código único es ${code}`, toastHung: "Bota colgada en la chimenea.",
+          toastOwnerOk: "Código verificado. Ahora ves los nombres de los remitentes.", toastCodeErr: "El código no coincide con esta chimenea.",
           toastCopied: "Enlace copiado al portapapeles."
         },
         en: {
-          brand: "Chimenea",
-          colors: "Colors",
-          fireplaceOf: (owner) => `${owner}'s Fireplace`,
-          createdOn: (dateStr) => `Created on ${dateStr}`,
+          brand: "Chimenea", colors: "Colors", fireplaceOf: (owner) => `${owner}'s Fireplace`, createdOn: (dateStr) => `Created on ${dateStr}`,
           stockingsCount: (n) => n === 1 ? "1 stocking hung on the fireplace" : `${n} stockings hung on the fireplace`,
           unlockDateLabel: "They open on December 25, 2026.",
           countdownPrefix: (d) => d <= 1 ? "They open tomorrow, on December 25." : `They open in ${d} days, on December 25.`,
           unlockedLabel: "It's December 25, 2026! Stockings are ready to open.",
-          shareBtn: "Share my fireplace",
-          hangLink: "Leave a stocking",
-          createLink: "Create yours",
-          accessCodeLink: "My access code",
-          shelfHeading: "Hung stockings",
-          shelfPrivacy: "Sender names visible only to owner",
-          hiddenSender: "Private sender",
-          ownerBanner: (code) => `Owner verified · Code ${code}`,
-          logoutBtn: "Sign out",
+          shareBtn: "Share my fireplace", hangLink: "Leave a stocking", createLink: "Create yours", accessCodeLink: "My access code",
+          shelfHeading: "Hung stockings", shelfPrivacy: "Sender names visible only to owner", hiddenSender: "Private sender",
+          ownerBanner: (code) => `Owner verified · Code ${code}`, logoutBtn: "Sign out",
           createHeroTitle: "Let your friends fill your fireplace.",
           createHeroSubtitle: "They leave stockings with a message, advice, or recommendation inside. You open them on December 25.",
-          ownerNameLabel: "Your name (fireplace owner)",
-          createPaletteLabel: "Choose your fireplace color palette",
-          submitCreateBtn: "Create my fireplace",
-          alreadyPrefix: "Already have a fireplace?",
-          alreadyCta: "Enter with your code",
-          donationAsk: "Like Chimenea?",
-          donationCta: "Support me with a donation",
-          backFireplace: "Back to current fireplace",
-          senderNameLabel: "Your name (required)",
-          categoryLabel: "Choose what to leave",
-          stockingColorLabel: "Your stocking color",
-          contentLabel: (catName) => `Your ${catName.toLowerCase()}`,
-          submitHangBtn: "Hang stocking on fireplace",
+          ownerNameLabel: "Your name (fireplace owner)", createPaletteLabel: "Choose your fireplace color palette",
+          submitCreateBtn: "Create my fireplace", alreadyPrefix: "Already have a fireplace?", alreadyCta: "Enter with your code",
+          donationAsk: "Like Chimenea?", donationCta: "Support me with a donation", backFireplace: "Back to current fireplace",
+          senderNameLabel: "Your name (required)", categoryLabel: "Choose what to leave", stockingColorLabel: "Your stocking color",
+          contentLabel: (catName) => `Your ${catName.toLowerCase()}`, submitHangBtn: "Hang stocking on fireplace",
           lockedMessage: (dateStr) => `This stocking is sealed until ${dateStr} at 00:00. No one can read its content before then.`,
           ownerOnlySenderNote: "Only you (as the authenticated owner) can see who left this stocking.",
-          toastCreated: (code) => `Fireplace created. Your unique code is ${code}`,
-          toastHung: "Stocking hung on the fireplace.",
-          toastOwnerOk: "Code verified. Sender names are now visible.",
-          toastCodeErr: "Code does not match this fireplace.",
+          toastCreated: (code) => `Fireplace created. Your unique code is ${code}`, toastHung: "Stocking hung on the fireplace.",
+          toastOwnerOk: "Code verified. Sender names are now visible.", toastCodeErr: "Code does not match this fireplace.",
           toastCopied: "Link copied to clipboard."
         },
         pt: {
-          brand: "Chimenea",
-          colors: "Cores",
-          fireplaceOf: (owner) => `A lareira de ${owner}`,
-          createdOn: (dateStr) => `Criada em ${dateStr}`,
+          brand: "Chimenea", colors: "Cores", fireplaceOf: (owner) => `A lareira de ${owner}`, createdOn: (dateStr) => `Criada em ${dateStr}`,
           stockingsCount: (n) => n === 1 ? "1 meia pendurada na lareira" : `${n} meias penduradas na lareira`,
           unlockDateLabel: "Abrem em 25 de dezembro de 2026.",
           countdownPrefix: (d) => d <= 1 ? "Abrem amanhã, em 25 de dezembro." : `Abrem em ${d} dias, em 25 de dezembro.`,
           unlockedLabel: "É 25 de dezembro de 2026! As meias podem ser abertas.",
-          shareBtn: "Compartilhar minha lareira",
-          hangLink: "Deixar uma meia",
-          createLink: "Crie a sua",
-          accessCodeLink: "Meu código de acesso",
-          shelfHeading: "Meias penduradas",
-          shelfPrivacy: "Nomes visíveis apenas para o proprietário",
-          hiddenSender: "Remetente privado",
-          ownerBanner: (code) => `Proprietário verificado · Código ${code}`,
-          logoutBtn: "Sair",
+          shareBtn: "Compartilhar minha lareira", hangLink: "Deixar uma meia", createLink: "Crie a sua", accessCodeLink: "Meu código de acesso",
+          shelfHeading: "Meias penduradas", shelfPrivacy: "Nomes visíveis apenas para o proprietário", hiddenSender: "Remetente privado",
+          ownerBanner: (code) => `Proprietário verificado · Código ${code}`, logoutBtn: "Sair",
           createHeroTitle: "Deixe seus amigos encherem sua lareira.",
           createHeroSubtitle: "Eles deixam meias com mensagem, conselho ou recomendação dentro. Você abre em 25 de dezembro.",
-          ownerNameLabel: "Seu nome (proprietário da lareira)",
-          createPaletteLabel: "Escolha a paleta de cores da sua lareira",
-          submitCreateBtn: "Criar minha lareira",
-          alreadyPrefix: "Já tem uma lareira?",
-          alreadyCta: "Entre com seu código",
-          donationAsk: "Curte o Chimenea?",
-          donationCta: "Apoie com uma doação",
-          backFireplace: "Voltar para a lareira atual",
-          senderNameLabel: "Seu nome (obrigatório)",
-          categoryLabel: "Escolha o que deixar",
-          stockingColorLabel: "Cor da sua meia",
-          contentLabel: (catName) => `Sua ${catName.toLowerCase()}`,
-          submitHangBtn: "Pendurar meia na lareira",
+          ownerNameLabel: "Seu nome (proprietário da lareira)", createPaletteLabel: "Escolha a paleta de cores da sua lareira",
+          submitCreateBtn: "Criar minha lareira", alreadyPrefix: "Já tem uma lareira?", alreadyCta: "Entre com seu código",
+          donationAsk: "Curte o Chimenea?", donationCta: "Apoie com uma doação", backFireplace: "Voltar para a lareira atual",
+          senderNameLabel: "Seu nome (obrigatório)", categoryLabel: "Escolha o que deixar", stockingColorLabel: "Cor da sua meia",
+          contentLabel: (catName) => `Sua ${catName.toLowerCase()}`, submitHangBtn: "Pendurar meia na lareira",
           lockedMessage: (dateStr) => `Esta meia fica lacrada até ${dateStr} às 00:00. Ninguém pode ler o conteúdo antes disso.`,
           ownerOnlySenderNote: "Apenas você (como proprietário autenticado) pode ver quem deixou esta meia.",
-          toastCreated: (code) => `Lareira criada. Seu código único é ${code}`,
-          toastHung: "Meia pendurada na lareira.",
-          toastOwnerOk: "Código verificado. Nomes agora visíveis.",
-          toastCodeErr: "O código não corresponde a esta lareira.",
+          toastCreated: (code) => `Lareira criada. Seu código único é ${code}`, toastHung: "Meia pendurada na lareira.",
+          toastOwnerOk: "Código verificado. Nomes agora visíveis.", toastCodeErr: "O código não corresponde a esta lareira.",
           toastCopied: "Link copiado para a área de transferência."
         }
       };
 
       const state = {
-        lang: "es",
-        theme: "warm-editorial",
-        soundEnabled: true,
-        audioCtx: null,
-        fireplace: null,
-        ownerCode: "",
-        isOwnerAuthenticated: false,
-        selectedCategory: "message",
-        selectedStockingColor: "#b83b35",
-        selectedStyle: "classic",
-        selectedCreateTheme: "warm-editorial"
+        lang: "es", theme: "warm-editorial", soundEnabled: true, audioCtx: null, fireplace: null,
+        ownerCode: "", isOwnerAuthenticated: false, selectedCategory: "message",
+        selectedStockingColor: "#b83b35", selectedStyle: "classic", selectedCreateTheme: "warm-editorial"
       };
 
       const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
@@ -1924,101 +1617,53 @@
         es: {
           title: "Guarda tu código de acceso",
           desc: "Con este código entras a tu chimenea desde cualquier teléfono y abres tus botas el 25. Si pierdes el código de acceso, no hay forma de recuperarlo.",
-          codeLabel: "Código de acceso",
-          fpCode: "Código de la chimenea",
-          linkEnd: "Es el final del link de tu chimenea:",
-          saveImage: "Guardar como imagen",
-          copyCode: "Copiar código de acceso",
-          mailCode: "Mándame el código por correo",
-          enterTitle: "Entra con tu código",
-          enterDesc: "Ingresa el código de acceso de la chimenea que creaste para abrirla, ver quién dejó cada bota y abrirlas el 25.",
-          enterBtn: "Entrar como propietario",
-          imgNote: "Queda en tu teléfono, como una foto. No la subas a redes.",
-          toastCodeCopied: "Código copiado.",
-          toastImageSaved: "Imagen guardada.",
-          toastImageErr: "No se pudo guardar la imagen. Copia el código en su lugar.",
-          enterWithCode: "Entrar con mi código",
-          hangDesc: "Dale estilo a tu bota y déjale un mensaje. Se abrirá el 25 de diciembre.",
-          styleLabel: "Estilo de tu bota",
+          codeLabel: "Código de acceso", fpCode: "Código de la chimenea", linkEnd: "Es el final del link de tu chimenea:",
+          saveImage: "Guardar como imagen", copyCode: "Copiar código de acceso", mailCode: "Mándame el código por correo",
+          enterTitle: "Entra con tu código", enterDesc: "Ingresa el código de acceso de esta chimenea para ver quién dejó cada bota y abrirlas el 25.",
+          enterBtn: "Entrar como propietario", imgNote: "Queda en tu teléfono, como una foto. No la subas a redes.",
+          toastCodeCopied: "Código copiado.", toastImageSaved: "Imagen guardada.",
+          toastImageErr: "No se pudo guardar la imagen. Copia el código en su lugar.", enterWithCode: "Entrar con mi código",
+          hangDesc: "Dale estilo a tu bota y déjale un mensaje. Se abrirá el 25 de diciembre.", styleLabel: "Estilo de tu bota",
           styleNames: { classic: "Clásica", stripes: "Rayas", dots: "Lunares", snow: "Nieve", hearts: "Corazones", stars: "Estrellas", plaid: "Cuadros" },
-          deleteMine: "Eliminar mi bota",
-          deleteConfirm: "¿Seguro? Toca otra vez para eliminar",
-          toastDeleted: "Bota eliminada.",
-          deleteFailed: "No se pudo eliminar la bota.",
-          yourBoot: "Tu bota",
-          yourMessage: "Tu mensaje",
-          fromLabel: (n) => `De: ${n}`,
-          toastNetErr: "No se pudo conectar. Revisa tu internet e inténtalo de nuevo.",
-          toastNotFound: "No encontramos esa chimenea.",
-          ownerOnlyOpen: "Esta bota solo la puede abrir el dueño de la chimenea.",
-          mailSubject: "Mi código de acceso de Chimenea",
-          mailBody: (code, url) => `Mi código de acceso: ${code}\n\nMi chimenea: ${url}`
+          deleteMine: "Eliminar mi bota", deleteConfirm: "¿Seguro? Toca otra vez para eliminar",
+          toastDeleted: "Bota eliminada.", deleteFailed: "No se pudo eliminar la bota.", yourBoot: "Tu bota", yourMessage: "Tu mensaje",
+          fromLabel: (n) => `De: ${n}`, toastNetErr: "No se pudo conectar. Revisa tu internet e inténtalo de nuevo.",
+          toastNotFound: "No encontramos esa chimenea.", ownerOnlyOpen: "Esta bota solo la puede abrir el dueño de la chimenea.",
+          mailSubject: "Mi código de acceso de Chimenea", mailBody: (code, url) => `Mi código de acceso: ${code}\n\nMi chimenea: ${url}`
         },
         en: {
           title: "Save your access code",
           desc: "With this code you can enter your fireplace from any phone and open your stockings on the 25th. If you lose the access code, there is no way to recover it.",
-          codeLabel: "Access code",
-          fpCode: "Fireplace code",
-          linkEnd: "It's the end of your fireplace link:",
-          saveImage: "Save as image",
-          copyCode: "Copy access code",
-          mailCode: "Email me the code",
-          enterTitle: "Enter with your code",
-          enterDesc: "Enter the access code of the fireplace you created to open it, see who left each stocking, and open them on the 25th.",
-          enterBtn: "Enter as owner",
-          imgNote: "It stays on your phone, like a photo. Don't post it online.",
-          toastCodeCopied: "Code copied.",
-          toastImageSaved: "Image saved.",
-          toastImageErr: "Could not save the image. Copy the code instead.",
-          enterWithCode: "Enter with my code",
-          hangDesc: "Style your stocking and leave a message. It opens on December 25.",
-          styleLabel: "Your stocking style",
+          codeLabel: "Access code", fpCode: "Fireplace code", linkEnd: "It's the end of your fireplace link:",
+          saveImage: "Save as image", copyCode: "Copy access code", mailCode: "Email me the code",
+          enterTitle: "Enter with your code", enterDesc: "Enter this fireplace's access code to see who left each stocking and open them on the 25th.",
+          enterBtn: "Enter as owner", imgNote: "It stays on your phone, like a photo. Don't post it online.",
+          toastCodeCopied: "Code copied.", toastImageSaved: "Image saved.",
+          toastImageErr: "Could not save the image. Copy the code instead.", enterWithCode: "Enter with my code",
+          hangDesc: "Style your stocking and leave a message. It opens on December 25.", styleLabel: "Your stocking style",
           styleNames: { classic: "Classic", stripes: "Stripes", dots: "Dots", snow: "Snow", hearts: "Hearts", stars: "Stars", plaid: "Plaid" },
-          deleteMine: "Delete my stocking",
-          deleteConfirm: "Sure? Tap again to delete",
-          toastDeleted: "Stocking deleted.",
-          deleteFailed: "Could not delete the stocking.",
-          yourBoot: "Your stocking",
-          yourMessage: "Your message",
-          fromLabel: (n) => `From: ${n}`,
-          toastNetErr: "Could not connect. Check your internet and try again.",
-          toastNotFound: "We couldn't find that fireplace.",
-          ownerOnlyOpen: "Only the fireplace owner can open this stocking.",
-          mailSubject: "My Chimenea access code",
-          mailBody: (code, url) => `My access code: ${code}\n\nMy fireplace: ${url}`
+          deleteMine: "Delete my stocking", deleteConfirm: "Sure? Tap again to delete",
+          toastDeleted: "Stocking deleted.", deleteFailed: "Could not delete the stocking.", yourBoot: "Your stocking", yourMessage: "Your message",
+          fromLabel: (n) => `From: ${n}`, toastNetErr: "Could not connect. Check your internet and try again.",
+          toastNotFound: "We couldn't find that fireplace.", ownerOnlyOpen: "Only the fireplace owner can open this stocking.",
+          mailSubject: "My Chimenea access code", mailBody: (code, url) => `My access code: ${code}\n\nMy fireplace: ${url}`
         },
         pt: {
           title: "Guarde seu código de acesso",
           desc: "Com este código você entra na sua lareira de qualquer celular e abre suas meias no dia 25. Se perder o código de acesso, não há como recuperá-lo.",
-          codeLabel: "Código de acesso",
-          fpCode: "Código da lareira",
-          linkEnd: "É o final do link da sua lareira:",
-          saveImage: "Salvar como imagem",
-          copyCode: "Copiar código de acesso",
-          mailCode: "Enviar o código por e-mail",
-          enterTitle: "Entre com seu código",
-          enterDesc: "Digite o código de acesso da lareira que você criou para abri-la, ver quem deixou cada meia e abri-las no dia 25.",
-          enterBtn: "Entrar como proprietário",
-          imgNote: "Fica no seu celular, como uma foto. Não publique nas redes.",
-          toastCodeCopied: "Código copiado.",
-          toastImageSaved: "Imagem salva.",
-          toastImageErr: "Não foi possível salvar a imagem. Copie o código.",
-          enterWithCode: "Entrar com meu código",
-          hangDesc: "Dê estilo à sua meia e deixe uma mensagem. Ela abre em 25 de dezembro.",
-          styleLabel: "Estilo da sua meia",
+          codeLabel: "Código de acesso", fpCode: "Código da lareira", linkEnd: "É o final do link da sua lareira:",
+          saveImage: "Salvar como imagem", copyCode: "Copiar código de acesso", mailCode: "Enviar o código por e-mail",
+          enterTitle: "Entre com seu código", enterDesc: "Digite o código de acesso desta lareira para ver quem deixou cada meia e abri-las no dia 25.",
+          enterBtn: "Entrar como proprietário", imgNote: "Fica no seu celular, como uma foto. Não publique nas redes.",
+          toastCodeCopied: "Código copiado.", toastImageSaved: "Imagem salva.",
+          toastImageErr: "Não foi possível salvar a imagem. Copie o código.", enterWithCode: "Entrar com meu código",
+          hangDesc: "Dê estilo à sua meia e deixe uma mensagem. Ela abre em 25 de dezembro.", styleLabel: "Estilo da sua meia",
           styleNames: { classic: "Clássica", stripes: "Listras", dots: "Bolinhas", snow: "Neve", hearts: "Corações", stars: "Estrelas", plaid: "Xadrez" },
-          deleteMine: "Excluir minha meia",
-          deleteConfirm: "Tem certeza? Toque de novo para excluir",
-          toastDeleted: "Meia excluída.",
-          deleteFailed: "Não foi possível excluir a meia.",
-          yourBoot: "Sua meia",
-          yourMessage: "Sua mensagem",
-          fromLabel: (n) => `De: ${n}`,
-          toastNetErr: "Não foi possível conectar. Verifique sua internet e tente de novo.",
-          toastNotFound: "Não encontramos essa lareira.",
-          ownerOnlyOpen: "Só o dono da lareira pode abrir esta meia.",
-          mailSubject: "Meu código de acesso do Chimenea",
-          mailBody: (code, url) => `Meu código de acesso: ${code}\n\nMinha lareira: ${url}`
+          deleteMine: "Excluir minha meia", deleteConfirm: "Tem certeza? Toque de novo para excluir",
+          toastDeleted: "Meia excluída.", deleteFailed: "Não foi possível excluir a meia.", yourBoot: "Sua meia", yourMessage: "Sua mensagem",
+          fromLabel: (n) => `De: ${n}`, toastNetErr: "Não foi possível conectar. Verifique sua internet e tente de novo.",
+          toastNotFound: "Não encontramos essa lareira.", ownerOnlyOpen: "Só o dono da lareira pode abrir esta meia.",
+          mailSubject: "Meu código de acesso do Chimenea", mailBody: (code, url) => `Meu código de acesso: ${code}\n\nMinha lareira: ${url}`
         }
       };
 
@@ -2046,40 +1691,25 @@
         return base + detail;
       }
 
-      function normCode(value) {
-        return String(value || "").trim().toUpperCase();
-      }
+      function normCode(value) { return String(value || "").trim().toUpperCase(); }
 
       function mapFp(j) {
         return {
-          id: j.id,
-          ownerName: j.owner_name,
-          theme: j.theme || "warm-editorial",
-          createdAt: j.created_at,
+          id: j.id, ownerName: j.owner_name, theme: j.theme || "warm-editorial", createdAt: j.created_at,
           stockings: (j.stockings || []).map((s) => ({
-            id: s.id,
-            category: s.category,
-            color: s.color,
-            style: s.style || "classic",
-            createdAt: s.created_at,
-            senderName: s.sender_name,
-            content: s.content
+            id: s.id, category: s.category, color: s.color, style: s.style || "classic",
+            createdAt: s.created_at, senderName: s.sender_name, content: s.content
           }))
         };
       }
 
-      // ---- Remote (Supabase RPC) ----
       const remoteApi = {
         async rpc(name, args) {
           let res;
           try {
             res = await fetch(`${CONFIG.SUPABASE_URL}/rest/v1/rpc/${name}`, {
               method: "POST",
-              headers: {
-                "Content-Type": "application/json",
-                apikey: CONFIG.SUPABASE_ANON_KEY,
-                Authorization: `Bearer ${CONFIG.SUPABASE_ANON_KEY}`
-              },
+              headers: { "Content-Type": "application/json", apikey: CONFIG.SUPABASE_ANON_KEY, Authorization: `Bearer ${CONFIG.SUPABASE_ANON_KEY}` },
               body: JSON.stringify(args)
             });
           } catch (networkErr) {
@@ -2097,48 +1727,23 @@
           const text = await res.text();
           return text ? JSON.parse(text) : null;
         },
-        async createFireplace({ id, ownerName, theme, code }) {
-          return mapFp(await this.rpc("create_fireplace", { p_id: id, p_owner: ownerName, p_theme: theme, p_code: code }));
-        },
-        async getFireplace(id) {
-          const j = await this.rpc("get_fireplace", { p_id: id });
-          return j ? mapFp(j) : null;
-        },
+        async createFireplace({ id, ownerName, theme, code }) { return mapFp(await this.rpc("create_fireplace", { p_id: id, p_owner: ownerName, p_theme: theme, p_code: code })); },
+        async getFireplace(id) { const j = await this.rpc("get_fireplace", { p_id: id }); return j ? mapFp(j) : null; },
         async hangStocking(fpId, s) {
-          return await this.rpc("hang_stocking", {
-            p_fp: fpId, p_sender: s.senderName, p_category: s.category, p_color: s.color,
-            p_content: s.content, p_style: s.style || "classic", p_token: s.token || ""
-          });
+          return await this.rpc("hang_stocking", { p_fp: fpId, p_sender: s.senderName, p_category: s.category, p_color: s.color, p_content: s.content, p_style: s.style || "classic", p_token: s.token || "" });
         },
-        async deleteStockingMine(fpId, id, token) {
-          return await this.rpc("delete_stocking_mine", { p_fp: fpId, p_id: id, p_token: token });
-        },
-        async getOwnerView(id, code) {
-          const j = await this.rpc("owner_view", { p_id: id, p_code: code });
-          return j ? mapFp(j) : null;
-        },
-        async loginWithCode(code) {
-          return await this.rpc("login_with_code", { p_code: code });
-        },
-        async setTheme(id, code, theme) {
-          await this.rpc("set_theme", { p_id: id, p_code: code, p_theme: theme });
-        }
+        async deleteStockingMine(fpId, id, token) { return await this.rpc("delete_stocking_mine", { p_fp: fpId, p_id: id, p_token: token }); },
+        async getOwnerView(id, code) { const j = await this.rpc("owner_view", { p_id: id, p_code: code }); return j ? mapFp(j) : null; },
+        async loginWithCode(code) { return await this.rpc("login_with_code", { p_code: code }); },
+        async setTheme(id, code, theme) { await this.rpc("set_theme", { p_id: id, p_code: code, p_theme: theme }); }
       };
 
-      // ---- Local demo (localStorage) ----
       const localApi = {
-        read(id) {
-          try { return JSON.parse(localStorage.getItem(STORAGE_PREFIX + "fp_" + id)); } catch (err) { return null; }
-        },
-        write(rec) {
-          try { localStorage.setItem(STORAGE_PREFIX + "fp_" + rec.id, JSON.stringify(rec)); } catch (err) { /* ignore */ }
-        },
+        read(id) { try { return JSON.parse(localStorage.getItem(STORAGE_PREFIX + "fp_" + id)); } catch (err) { return null; } },
+        write(rec) { try { localStorage.setItem(STORAGE_PREFIX + "fp_" + rec.id, JSON.stringify(rec)); } catch (err) { /* ignore */ } },
         toFp(rec, asOwner) {
           return {
-            id: rec.id,
-            ownerName: rec.ownerName,
-            theme: rec.theme,
-            createdAt: rec.createdAt,
+            id: rec.id, ownerName: rec.ownerName, theme: rec.theme, createdAt: rec.createdAt,
             stockings: rec.stockings.map((s) => asOwner
               ? { id: s.id, category: s.category, color: s.color, style: s.style, createdAt: s.createdAt, senderName: s.senderName, content: isUnlockedByDate() ? s.content : null }
               : { id: s.id, category: s.category, color: s.color, style: s.style, createdAt: s.createdAt })
@@ -2146,36 +1751,22 @@
         },
         async createFireplace({ id, ownerName, theme, code }) {
           const rec = { id, ownerName, theme, accessCode: code, createdAt: new Date().toISOString(), stockings: [] };
-          this.write(rec);
-          return this.toFp(rec, false);
+          this.write(rec); return this.toFp(rec, false);
         },
-        async getFireplace(id) {
-          const rec = this.read(id);
-          return rec ? this.toFp(rec, false) : null;
-        },
+        async getFireplace(id) { const rec = this.read(id); return rec ? this.toFp(rec, false) : null; },
         async hangStocking(fpId, s) {
-          const rec = this.read(fpId);
-          if (!rec) throw new Error("not found");
+          const rec = this.read(fpId); if (!rec) throw new Error("not found");
           const id = "stk_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-          rec.stockings.push({
-            id, senderName: s.senderName, category: s.category, color: s.color, style: s.style || "classic",
-            content: s.content, token: s.token || "", createdAt: new Date().toISOString()
-          });
-          this.write(rec);
-          return id;
+          rec.stockings.push({ id, senderName: s.senderName, category: s.category, color: s.color, style: s.style || "classic", content: s.content, token: s.token || "", createdAt: new Date().toISOString() });
+          this.write(rec); return id;
         },
         async deleteStockingMine(fpId, id, token) {
-          const rec = this.read(fpId);
-          if (!rec || !token) return false;
+          const rec = this.read(fpId); if (!rec || !token) return false;
           const before = rec.stockings.length;
           rec.stockings = rec.stockings.filter((x) => !(x.id === id && x.token === token));
-          this.write(rec);
-          return rec.stockings.length < before;
+          this.write(rec); return rec.stockings.length < before;
         },
-        async getOwnerView(id, code) {
-          const rec = this.read(id);
-          return rec && rec.accessCode === code ? this.toFp(rec, true) : null;
-        },
+        async getOwnerView(id, code) { const rec = this.read(id); return rec && rec.accessCode === code ? this.toFp(rec, true) : null; },
         async loginWithCode(code) {
           try {
             for (let i = 0; i < localStorage.length; i++) {
@@ -2188,15 +1779,11 @@
           } catch (err) { /* ignore */ }
           return null;
         },
-        async setTheme(id, code, theme) {
-          const rec = this.read(id);
-          if (rec && rec.accessCode === code) { rec.theme = theme; this.write(rec); }
-        }
+        async setTheme(id, code, theme) { const rec = this.read(id); if (rec && rec.accessCode === code) { rec.theme = theme; this.write(rec); } }
       };
 
       const api = REMOTE ? remoteApi : localApi;
 
-      // ---- Botas dibujadas con estilo ----
       const STOCKING_STYLES = ["classic", "stripes", "dots", "snow", "hearts", "stars", "plaid"];
       let bootUid = 0;
 
@@ -2250,10 +1837,8 @@
         }
         return `<svg width="${w}" height="${h}" viewBox="0 0 36 42" aria-hidden="true">` +
           `<defs><clipPath id="${id}"><path d="${shape}" /></clipPath></defs>` +
-          `<path d="${shape}" fill="${c}" />` +
-          `<g clip-path="url(#${id})">${deco}</g>` +
-          `<rect x="11" y="2" width="14" height="7" rx="2.5" fill="#f3efe6" stroke="#18221e" stroke-opacity="0.2" />` +
-          `</svg>`;
+          `<path d="${shape}" fill="${c}" /><g clip-path="url(#${id})">${deco}</g>` +
+          `<rect x="11" y="2" width="14" height="7" rx="2.5" fill="#f3efe6" stroke="#18221e" stroke-opacity="0.2" /></svg>`;
       }
 
       function renderBootPicker() {
@@ -2268,34 +1853,17 @@
           btn.className = "style-btn" + (state.selectedStyle === key ? " is-selected" : "");
           btn.setAttribute("aria-pressed", state.selectedStyle === key ? "true" : "false");
           btn.innerHTML = bootSvg(state.selectedStockingColor, key, 30, 35) + `<span>${st.styleNames[key]}</span>`;
-          btn.addEventListener("click", () => {
-            state.selectedStyle = key;
-            renderBootPicker();
-          });
+          btn.addEventListener("click", () => { state.selectedStyle = key; renderBootPicker(); });
           row.appendChild(btn);
         });
         preview.innerHTML = `<span class="stocking-sway">${bootSvg(state.selectedStockingColor, state.selectedStyle, 76, 89)}</span>`;
       }
 
       function mineKey(fpId) { return STORAGE_PREFIX + "mine_" + fpId; }
-      function getMine(fpId) {
-        try { return JSON.parse(localStorage.getItem(mineKey(fpId))) || {}; } catch (err) { return {}; }
-      }
-      function saveMine(fpId, stockingId, data) {
-        const all = getMine(fpId);
-        all[stockingId] = data;
-        try { localStorage.setItem(mineKey(fpId), JSON.stringify(all)); } catch (err) { /* ignore */ }
-      }
-      function removeMine(fpId, stockingId) {
-        const all = getMine(fpId);
-        delete all[stockingId];
-        try { localStorage.setItem(mineKey(fpId), JSON.stringify(all)); } catch (err) { /* ignore */ }
-      }
-      function randomToken() {
-        const bytes = new Uint8Array(16);
-        (window.crypto || window.msCrypto).getRandomValues(bytes);
-        return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
-      }
+      function getMine(fpId) { try { return JSON.parse(localStorage.getItem(mineKey(fpId))) || {}; } catch (err) { return {}; } }
+      function saveMine(fpId, stockingId, data) { const all = getMine(fpId); all[stockingId] = data; try { localStorage.setItem(mineKey(fpId), JSON.stringify(all)); } catch (err) { /* ignore */ } }
+      function removeMine(fpId, stockingId) { const all = getMine(fpId); delete all[stockingId]; try { localStorage.setItem(mineKey(fpId), JSON.stringify(all)); } catch (err) { /* ignore */ } }
+      function randomToken() { const bytes = new Uint8Array(16); (window.crypto || window.msCrypto).getRandomValues(bytes); return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join(""); }
 
       async function deleteStockingFlow(item) {
         const st = SHEET_TEXT[state.lang];
@@ -2313,25 +1881,15 @@
         }
       }
 
-      function rememberOwner(id, code) {
-        try { localStorage.setItem(STORAGE_PREFIX + "owner_" + id, code); } catch (err) { /* ignore */ }
-      }
-      function recallOwner(id) {
-        try { return localStorage.getItem(STORAGE_PREFIX + "owner_" + id); } catch (err) { return null; }
-      }
-      function forgetOwner(id) {
-        try { localStorage.removeItem(STORAGE_PREFIX + "owner_" + id); } catch (err) { /* ignore */ }
-      }
-      function setActiveId(id) {
-        try { localStorage.setItem(ACTIVE_ID_KEY, id); } catch (err) { /* ignore */ }
-      }
+      function rememberOwner(id, code) { try { localStorage.setItem(STORAGE_PREFIX + "owner_" + id, code); } catch (err) { /* ignore */ } }
+      function recallOwner(id) { try { return localStorage.getItem(STORAGE_PREFIX + "owner_" + id); } catch (err) { return null; } }
+      function forgetOwner(id) { try { localStorage.removeItem(STORAGE_PREFIX + "owner_" + id); } catch (err) { /* ignore */ } }
+      function setActiveId(id) { try { localStorage.setItem(ACTIVE_ID_KEY, id); } catch (err) { /* ignore */ } }
 
       async function refreshFireplace() {
         const id = state.fireplace.id;
         if (!id) return;
-        const fp = state.isOwnerAuthenticated
-          ? await api.getOwnerView(id, state.ownerCode)
-          : await api.getFireplace(id);
+        const fp = state.isOwnerAuthenticated ? await api.getOwnerView(id, state.ownerCode) : await api.getFireplace(id);
         if (fp) state.fireplace = fp;
       }
 
@@ -2343,29 +1901,17 @@
           state.ownerCode = "";
           if (saved) {
             fp = await api.getOwnerView(id, saved);
-            if (fp) {
-              state.isOwnerAuthenticated = true;
-              state.ownerCode = saved;
-            } else {
-              forgetOwner(id);
-            }
+            if (fp) { state.isOwnerAuthenticated = true; state.ownerCode = saved; } else { forgetOwner(id); }
           }
           if (!fp) fp = await api.getFireplace(id);
-          if (!fp) {
-            showToast(SHEET_TEXT[state.lang].toastNotFound);
-            switchView("view-create");
-            return false;
-          }
+          if (!fp) { showToast(SHEET_TEXT[state.lang].toastNotFound); switchView("view-create"); return false; }
           state.fireplace = fp;
           setActiveId(id);
           applyTheme(fp.theme || "warm-editorial");
           renderAllUI();
           switchView("view-fireplace");
           return true;
-        } catch (err) {
-          showToast(netErr(err));
-          return false;
-        }
+        } catch (err) { showToast(netErr(err)); return false; }
       }
 
       function showToast(msg) {
@@ -2373,9 +1919,7 @@
         toastEl.textContent = msg;
         toastEl.classList.add("is-shown");
         clearTimeout(showToast._timer);
-        showToast._timer = setTimeout(() => {
-          toastEl.classList.remove("is-shown");
-        }, 2800);
+        showToast._timer = setTimeout(() => { toastEl.classList.remove("is-shown"); }, 2800);
       }
 
       function playSoftTone(freq, durationSec) {
@@ -2383,12 +1927,8 @@
         try {
           const AudioContextClass = window.AudioContext || window.webkitAudioContext;
           if (!AudioContextClass) return;
-          if (!state.audioCtx) {
-            state.audioCtx = new AudioContextClass();
-          }
-          if (state.audioCtx.state === "suspended") {
-            state.audioCtx.resume();
-          }
+          if (!state.audioCtx) state.audioCtx = new AudioContextClass();
+          if (state.audioCtx.state === "suspended") state.audioCtx.resume();
           const ctx = state.audioCtx;
           const osc = ctx.createOscillator();
           const gain = ctx.createGain();
@@ -2397,13 +1937,9 @@
           gain.gain.setValueAtTime(0.001, ctx.currentTime);
           gain.gain.exponentialRampToValueAtTime(0.04, ctx.currentTime + 0.04);
           gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + durationSec);
-          osc.connect(gain);
-          gain.connect(ctx.destination);
-          osc.start();
-          osc.stop(ctx.currentTime + durationSec);
-        } catch (err) {
-          // Audio blocked or unsupported
-        }
+          osc.connect(gain); gain.connect(ctx.destination);
+          osc.start(); osc.stop(ctx.currentTime + durationSec);
+        } catch (err) { /* ignore */ }
       }
 
       function applyTheme(themeName) {
@@ -2415,39 +1951,19 @@
       }
 
       function switchView(viewId) {
-        document.querySelectorAll(".view-section").forEach((sec) => {
-          sec.classList.toggle("is-active", sec.id === viewId);
-        });
+        document.querySelectorAll(".view-section").forEach((sec) => { sec.classList.toggle("is-active", sec.id === viewId); });
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
 
-      function openModal(modalId) {
-        const el = document.getElementById(modalId);
-        if (el) el.classList.add("is-open");
-        playSoftTone(523.25, 0.14);
-      }
-
-      function closeModal(modalId) {
-        const el = document.getElementById(modalId);
-        if (el) el.classList.remove("is-open");
-      }
-
-      function isUnlockedByDate() {
-        return new Date().getTime() >= UNLOCK_DATE.getTime();
-      }
+      function openModal(modalId) { const el = document.getElementById(modalId); if (el) el.classList.add("is-open"); playSoftTone(523.25, 0.14); }
+      function closeModal(modalId) { const el = document.getElementById(modalId); if (el) el.classList.remove("is-open"); }
+      function isUnlockedByDate() { return new Date().getTime() >= UNLOCK_DATE.getTime(); }
 
       function updateCountdown() {
         const tr = I18N[state.lang];
         const countdownEl = document.getElementById("unlock-countdown-label");
-        const now = new Date();
-        const diff = UNLOCK_DATE.getTime() - now.getTime();
-
-        if (diff <= 0) {
-          countdownEl.textContent = tr.unlockedLabel;
-          return;
-        }
-        const days = Math.ceil(diff / 86400000);
-        countdownEl.textContent = tr.countdownPrefix(days);
+        const diff = UNLOCK_DATE.getTime() - new Date().getTime();
+        countdownEl.textContent = diff <= 0 ? tr.unlockedLabel : tr.countdownPrefix(Math.ceil(diff / 86400000));
       }
 
       function renderStockings() {
@@ -2455,16 +1971,9 @@
         const fp = state.fireplace;
         const shelfEl = document.getElementById("stockings-shelf");
         const listEl = document.getElementById("stockings-list");
-        const countLabel = document.getElementById("stockings-count-label");
+        document.getElementById("stockings-count-label").textContent = tr.stockingsCount(fp.stockings.length);
 
-        countLabel.textContent = tr.stockingsCount(fp.stockings.length);
-
-        if (!fp.stockings.length) {
-          shelfEl.classList.add("is-empty");
-          listEl.innerHTML = "";
-          return;
-        }
-
+        if (!fp.stockings.length) { shelfEl.classList.add("is-empty"); listEl.innerHTML = ""; return; }
         shelfEl.classList.remove("is-empty");
         listEl.innerHTML = "";
 
@@ -2508,11 +2017,8 @@
 
         const tr = I18N[state.lang];
         const catObj = CATEGORIES[item.category] || CATEGORIES.message;
-        const catTitle = catObj[state.lang] || catObj.es;
-        const bodyEl = document.getElementById("modal-inspect-title");
+        document.getElementById("modal-inspect-title").textContent = `${catObj[state.lang] || catObj.es} · #${index + 1}`;
         const contentContainer = document.getElementById("inspect-body");
-
-        bodyEl.textContent = `${catTitle} · #${index + 1}`;
         contentContainer.innerHTML = "";
 
         const st = SHEET_TEXT[state.lang];
@@ -2529,7 +2035,6 @@
           metaP.className = "modal-desc";
           metaP.textContent = state.isOwnerAuthenticated ? st.fromLabel(item.senderName) : st.yourBoot;
           contentContainer.appendChild(metaP);
-
           if (state.isOwnerAuthenticated) {
             const noteP = document.createElement("p");
             noteP.className = "modal-desc";
@@ -2540,20 +2045,13 @@
 
         const lockBox = document.createElement("div");
         lockBox.className = "lock-callout";
-
         const ownerCanRead = state.isOwnerAuthenticated && unlocked && item.content != null;
-        if (ownerCanRead) {
-          lockBox.textContent = item.content;
-        } else if (!state.isOwnerAuthenticated && mine && mine.content) {
-          lockBox.textContent = `${st.yourMessage}: ${mine.content}`;
-        } else if (unlocked && !state.isOwnerAuthenticated) {
-          lockBox.textContent = st.ownerOnlyOpen;
-        } else {
-          lockBox.textContent = tr.lockedMessage(formatLongDate(UNLOCK_DATE.toISOString(), state.lang));
-        }
+        if (ownerCanRead) lockBox.textContent = item.content;
+        else if (!state.isOwnerAuthenticated && mine && mine.content) lockBox.textContent = `${st.yourMessage}: ${mine.content}`;
+        else if (unlocked && !state.isOwnerAuthenticated) lockBox.textContent = st.ownerOnlyOpen;
+        else lockBox.textContent = tr.lockedMessage(formatLongDate(UNLOCK_DATE.toISOString(), state.lang));
         contentContainer.appendChild(lockBox);
 
-        // Eliminar: solo el visitante puede eliminar su propia bota
         if (!state.isOwnerAuthenticated && mine) {
           const delBtn = document.createElement("button");
           delBtn.type = "button";
@@ -2566,11 +2064,7 @@
               delBtn.classList.add("is-confirming");
               delBtn.textContent = st.deleteConfirm;
               setTimeout(() => {
-                if (armed && delBtn.isConnected) {
-                  armed = false;
-                  delBtn.classList.remove("is-confirming");
-                  delBtn.textContent = st.deleteMine;
-                }
+                if (armed && delBtn.isConnected) { armed = false; delBtn.classList.remove("is-confirming"); delBtn.textContent = st.deleteMine; }
               }, 4000);
               return;
             }
@@ -2584,8 +2078,7 @@
       }
 
       function buildShareUrl() {
-        const fp = state.fireplace;
-        return `${window.location.origin}${window.location.pathname}?fp=${encodeURIComponent(fp.id)}`;
+        return `${window.location.origin}${window.location.pathname}?fp=${encodeURIComponent(state.fireplace.id)}`;
       }
 
       function renderCodeSheetTexts() {
@@ -2665,20 +2158,17 @@
           const css = (name) => cs.getPropertyValue(name).trim();
           const W = 1080, H = 1350;
           const canvas = document.createElement("canvas");
-          canvas.width = W;
-          canvas.height = H;
+          canvas.width = W; canvas.height = H;
           const ctx = canvas.getContext("2d");
           const serif = '"Instrument Serif", Georgia, serif';
           const sans = '"Inter", -apple-system, "Segoe UI", sans-serif';
 
           ctx.fillStyle = css("--bg-page") || "#f5f2eb";
           ctx.fillRect(0, 0, W, H);
-
           ctx.textAlign = "center";
           ctx.fillStyle = css("--text-main");
           ctx.font = `italic 76px ${serif}`;
           ctx.fillText("Chimenea", W / 2, 170);
-
           ctx.fillStyle = css("--text-muted");
           ctx.font = `500 34px ${sans}`;
           ctx.fillText(I18N[state.lang].fireplaceOf(fp.ownerName), W / 2, 240);
@@ -2687,27 +2177,18 @@
           ctx.fillStyle = css("--bg-surface-soft");
           roundedRectPath(ctx, cx, cy, cw, ch, 44);
           ctx.fill();
-
           ctx.fillStyle = css("--text-muted");
           ctx.font = `500 30px ${sans}`;
           ctx.fillText(st.codeLabel, W / 2, cy + 90);
-
           ctx.fillStyle = css("--text-main");
           let size = 120;
           ctx.font = `${size}px ${serif}`;
           const codeText = state.ownerCode.split("").join("\u200A");
-          while (ctx.measureText(codeText).width > cw - 80 && size > 50) {
-            size -= 4;
-            ctx.font = `${size}px ${serif}`;
-          }
+          while (ctx.measureText(codeText).width > cw - 80 && size > 50) { size -= 4; ctx.font = `${size}px ${serif}`; }
           ctx.fillText(codeText, W / 2, cy + 235);
-
           ctx.strokeStyle = css("--border-subtle");
           ctx.lineWidth = 2;
-          ctx.beginPath();
-          ctx.moveTo(cx + 40, cy + 300);
-          ctx.lineTo(cx + cw - 40, cy + 300);
-          ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(cx + 40, cy + 300); ctx.lineTo(cx + cw - 40, cy + 300); ctx.stroke();
 
           ctx.textAlign = "left";
           ctx.fillStyle = css("--text-muted");
@@ -2717,7 +2198,6 @@
           ctx.fillStyle = css("--text-main");
           ctx.font = `46px ${serif}`;
           ctx.fillText(fp.id, cx + cw - 48, cy + 382);
-
           ctx.textAlign = "left";
           ctx.fillStyle = css("--text-muted");
           ctx.font = `500 28px ${sans}`;
@@ -2725,7 +2205,6 @@
           ctx.fillStyle = css("--text-main");
           ctx.font = `600 32px ${sans}`;
           ctx.fillText("\u2026/?fp=" + fp.id, cx + 48, cy + 506);
-
           ctx.textAlign = "center";
           ctx.fillStyle = css("--text-muted");
           ctx.font = `500 30px ${sans}`;
@@ -2733,19 +2212,11 @@
 
           const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
           if (!blob) throw new Error("no blob");
-          const dl = window.claude && window.claude.use ? await window.claude.use("downloads") : null;
-          if (dl) {
-            await dl.save({ filename: `chimenea-codigo-${fp.id}.png`, data: blob });
-          } else {
-            const url = URL.createObjectURL(blob);
-            const a = document.createElement("a");
-            a.href = url;
-            a.download = `chimenea-codigo-${fp.id}.png`;
-            document.body.appendChild(a);
-            a.click();
-            document.body.removeChild(a);
-            setTimeout(() => URL.revokeObjectURL(url), 4000);
-          }
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url; a.download = `chimenea-codigo-${fp.id}.png`;
+          document.body.appendChild(a); a.click(); document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(url), 4000);
           showToast(st.toastImageSaved);
         } catch (err) {
           if (!(err && err.code === "declined")) showToast(st.toastImageErr);
@@ -2757,7 +2228,6 @@
         const shareUrl = `${window.location.origin}${window.location.pathname}?fp=${encodeURIComponent(fp.id)}`;
         const shareText = encodeURIComponent(`${I18N[state.lang].fireplaceOf(fp.ownerName)} — ${shareUrl}`);
         const encodedUrl = encodeURIComponent(shareUrl);
-
         document.getElementById("share-url-input").value = shareUrl;
         document.getElementById("share-whatsapp-link").href = `https://wa.me/?text=${shareText}`;
         document.getElementById("share-x-link").href = `https://twitter.com/intent/tweet?text=${shareText}`;
@@ -2771,16 +2241,14 @@
         document.documentElement.lang = state.lang;
         document.getElementById("lang-btn").textContent = state.lang.toUpperCase();
         document.getElementById("colors-btn-label").textContent = tr.colors;
-
         document.getElementById("fireplace-heading").textContent = tr.fireplaceOf(fp.ownerName);
         document.getElementById("fireplace-created-label").textContent = tr.createdOn(formatLongDate(fp.createdAt, state.lang));
         document.getElementById("share-btn-label").textContent = tr.shareBtn;
         document.getElementById("hang-stocking-btn").textContent = tr.hangLink;
         document.getElementById("open-create-view-btn").textContent = tr.createLink;
+
         const isOwner = state.isOwnerAuthenticated;
-        document.getElementById("open-access-code-btn").textContent = isOwner
-          ? tr.accessCodeLink
-          : SHEET_TEXT[state.lang].enterWithCode;
+        document.getElementById("open-access-code-btn").textContent = isOwner ? tr.accessCodeLink : SHEET_TEXT[state.lang].enterWithCode;
         document.getElementById("share-fireplace-btn").hidden = !isOwner;
         document.getElementById("colors-btn").hidden = !isOwner;
         document.getElementById("hang-stocking-btn").hidden = isOwner;
@@ -2816,14 +2284,12 @@
         renderBootPicker();
 
         document.querySelectorAll("#category-pills .category-pill-btn").forEach((btn) => {
-          const catKey = btn.getAttribute("data-category");
-          const catObj = CATEGORIES[catKey];
+          const catObj = CATEGORIES[btn.getAttribute("data-category")];
           if (catObj) btn.textContent = catObj[state.lang] || catObj.es;
         });
 
         const activeCatObj = CATEGORIES[state.selectedCategory] || CATEGORIES.message;
-        const activeCatLabel = activeCatObj[state.lang] || activeCatObj.es;
-        document.getElementById("content-label").textContent = tr.contentLabel(activeCatLabel);
+        document.getElementById("content-label").textContent = tr.contentLabel(activeCatObj[state.lang] || activeCatObj.es);
         const placeholderKey = state.lang === "en" ? "placeholderEn" : state.lang === "pt" ? "placeholderPt" : "placeholderEs";
         document.getElementById("stocking-content-input").placeholder = activeCatObj[placeholderKey];
 
@@ -2834,8 +2300,7 @@
 
       function initSnow() {
         const snowLayer = document.getElementById("snow-layer");
-        const count = 24;
-        for (let i = 0; i < count; i++) {
+        for (let i = 0; i < 24; i++) {
           const flake = document.createElement("span");
           flake.className = "snowflake";
           const size = 3 + (i % 4);
@@ -2855,8 +2320,7 @@
 
         document.getElementById("lang-btn").addEventListener("click", () => {
           const order = ["es", "en", "pt"];
-          const next = order[(order.indexOf(state.lang) + 1) % order.length];
-          state.lang = next;
+          state.lang = order[(order.indexOf(state.lang) + 1) % order.length];
           renderAllUI();
         });
 
@@ -2876,10 +2340,7 @@
           copyText(state.ownerCode).then(() => showToast(SHEET_TEXT[state.lang].toastCodeCopied));
         });
         document.getElementById("save-code-image-btn").addEventListener("click", saveCodeAsImage);
-
-        document.addEventListener("keydown", (e) => {
-          if (e.key === "Escape") closeModal("modal-code");
-        });
+        document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal("modal-code"); });
 
         document.getElementById("donate-thanks-btn").addEventListener("click", () => {
           closeModal("modal-donate");
@@ -2892,24 +2353,17 @@
           openModal("modal-share");
         });
 
+        // Ajuste: usa copyText() moderno con fallback
         document.getElementById("copy-link-btn").addEventListener("click", () => {
-          const input = document.getElementById("share-url-input");
-          input.select();
-          try {
-            document.execCommand("copy");
-          } catch (err) {
-            // Fallback ignored
-          }
-          showToast(I18N[state.lang].toastCopied);
+          const value = document.getElementById("share-url-input").value;
+          copyText(value).then(() => showToast(I18N[state.lang].toastCopied));
         });
 
         document.getElementById("stocking-content-input").addEventListener("input", (e) => {
           document.getElementById("content-counter").textContent = `${e.target.value.length}/400`;
         });
 
-        document.getElementById("hang-stocking-btn").addEventListener("click", () => {
-          openModal("modal-hang");
-        });
+        document.getElementById("hang-stocking-btn").addEventListener("click", () => openModal("modal-hang"));
 
         document.querySelectorAll("#category-pills .category-pill-btn").forEach((btn) => {
           btn.addEventListener("click", () => {
@@ -2942,27 +2396,18 @@
           try {
             const token = randomToken();
             const newId = await api.hangStocking(state.fireplace.id, {
-              senderName,
-              category: state.selectedCategory,
-              color: state.selectedStockingColor,
-              style: state.selectedStyle,
-              content,
-              token
+              senderName, category: state.selectedCategory, color: state.selectedStockingColor,
+              style: state.selectedStyle, content, token
             });
             if (newId) saveMine(state.fireplace.id, newId, { token, content, senderName });
             await refreshFireplace();
             document.getElementById("content-counter").textContent = "0/400";
-            senderInput.value = "";
-            contentInput.value = "";
+            senderInput.value = ""; contentInput.value = "";
             closeModal("modal-hang");
             renderAllUI();
             playSoftTone(587.33, 0.18);
             showToast(I18N[state.lang].toastHung);
-          } catch (err) {
-            showToast(netErr(err));
-          } finally {
-            btn.disabled = false;
-          }
+          } catch (err) { showToast(netErr(err)); } finally { btn.disabled = false; }
         });
 
         document.querySelectorAll("#create-palette-grid .palette-chip").forEach((chip) => {
@@ -2996,31 +2441,20 @@
           btn.disabled = true;
           try {
             const code = generateUniqueCode();
-            const fp = await api.createFireplace({
-              id: slugifyId(ownerName),
-              ownerName,
-              theme: state.selectedCreateTheme,
-              code
-            });
+            const fp = await api.createFireplace({ id: slugifyId(ownerName), ownerName, theme: state.selectedCreateTheme, code });
             state.fireplace = fp;
             state.ownerCode = code;
             state.isOwnerAuthenticated = true;
             rememberOwner(fp.id, code);
-            saveMyOwnerFp(fp.id, code);
             setActiveId(fp.id);
             try { history.replaceState(null, "", "?fp=" + encodeURIComponent(fp.id)); } catch (err) { /* ignore */ }
             applyTheme(fp.theme);
             nameInput.value = "";
-
             switchView("view-fireplace");
             renderAllUI();
             playSoftTone(659.25, 0.2);
             openAccessCodeModal();
-          } catch (err) {
-            showToast(netErr(err));
-          } finally {
-            btn.disabled = false;
-          }
+          } catch (err) { showToast(netErr(err)); } finally { btn.disabled = false; }
         });
 
         document.getElementById("verify-code-form").addEventListener("submit", async (e) => {
@@ -3029,12 +2463,8 @@
           if (!entered) return;
           try {
             const id = await api.loginWithCode(entered);
-            if (!id) {
-              showToast(I18N[state.lang].toastCodeErr);
-              return;
-            }
+            if (!id) { showToast(I18N[state.lang].toastCodeErr); return; }
             rememberOwner(id, entered);
-            saveMyOwnerFp(id, entered);
             closeModal("modal-code");
             const ok = await loadFireplaceById(id);
             if (ok) {
@@ -3042,9 +2472,7 @@
               playSoftTone(783.99, 0.18);
               showToast(I18N[state.lang].toastOwnerOk);
             }
-          } catch (err) {
-            showToast(netErr(err));
-          }
+          } catch (err) { showToast(netErr(err)); }
         });
 
         document.getElementById("owner-logout-btn").addEventListener("click", async () => {
@@ -3063,23 +2491,13 @@
         });
 
         document.querySelectorAll(".modal-backdrop").forEach((backdrop) => {
-          backdrop.addEventListener("click", (e) => {
-            if (e.target === backdrop) {
-              backdrop.classList.remove("is-open");
-            }
-          });
+          backdrop.addEventListener("click", (e) => { if (e.target === backdrop) backdrop.classList.remove("is-open"); });
         });
       }
 
       async function bootstrap() {
         initSnow();
-        state.fireplace = {
-          id: "",
-          ownerName: "…",
-          theme: "warm-editorial",
-          createdAt: new Date().toISOString(),
-          stockings: []
-        };
+        state.fireplace = { id: "", ownerName: "…", theme: "warm-editorial", createdAt: new Date().toISOString(), stockings: [] };
         applyTheme("warm-editorial");
         bindEvents();
         renderAllUI();
@@ -3087,13 +2505,8 @@
 
         const params = new URLSearchParams(window.location.search);
         let id = params.get("fp");
-        if (!id) {
-          try { id = localStorage.getItem(ACTIVE_ID_KEY); } catch (err) { id = null; }
-        }
-        if (!id) {
-          switchView("view-create");
-          return;
-        }
+        if (!id) { try { id = localStorage.getItem(ACTIVE_ID_KEY); } catch (err) { id = null; } }
+        if (!id) { switchView("view-create"); return; }
         await loadFireplaceById(id);
       }
 
